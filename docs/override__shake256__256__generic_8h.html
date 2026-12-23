@@ -62,7 +62,7 @@
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr style="height: 56px;">
-  <td id="projectlogo"><img alt="Logo" src="FOX-CRYPTO.png"/></td>
+  <td id="projectlogo"><img alt="Logo" src="sentyron-light.svg"/></td>
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">XMSS Library
    </div>
@@ -132,16 +132,14 @@ $(document).ready(function(){initNavTree('override__shake256__256__generic_8h.ht
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &lt;stddef.h&gt;</code><br />
 <code>#include &lt;stdint.h&gt;</code><br />
-<code>#include &quot;<a class="el" href="types_8h_source.html">types.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="types_8h.html">types.h</a>&quot;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for override_shake256_256_generic.h:</div>
 <div class="dyncontent">
 <div class="center"><iframe scrolling="no" frameborder="0" src="override__shake256__256__generic_8h__incl.svg" width="288" height="276"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe>
 </div>
 </div>
-</div>
-<p><a href="override__shake256__256__generic_8h_source.html">Go to the source code of this file.</a></p>
-<table class="memberdecls">
+</div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="define-members"></a>
 Macros</h2></td></tr>
 <tr class="memitem:ac0c2bca973bc02a3d88803b1cfc49e32"><td class="memItemLeft" align="right" valign="top"><a id="ac0c2bca973bc02a3d88803b1cfc49e32"></a>
@@ -151,15 +149,15 @@ Macros</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:aed1b9b1b7c27734cb4c092b49ef5f31e"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="override__shake256__256__generic_8h.html#aed1b9b1b7c27734cb4c092b49ef5f31e">xmss_shake256_256_init</a> (void)</td></tr>
-<tr class="memdesc:aed1b9b1b7c27734cb4c092b49ef5f31e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generic digest initialization function. Returns a context for use by the update and finalize functions. The supplier of the generic digest override has full control over the context; the returned context is treated as opaque by the XMSS library.  <a href="override__shake256__256__generic_8h.html#aed1b9b1b7c27734cb4c092b49ef5f31e">More...</a><br /></td></tr>
-<tr class="separator:aed1b9b1b7c27734cb4c092b49ef5f31e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8b50c97550145cf32343d6d27c45e02d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="override__shake256__256__generic_8h.html#a8b50c97550145cf32343d6d27c45e02d">xmss_shake256_256_update</a> (void *context, const uint8_t *data, size_t data_length)</td></tr>
-<tr class="memdesc:a8b50c97550145cf32343d6d27c45e02d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generic digest update function. Updates the internal hash state for a single digest calculation with the additional data supplied.  <a href="override__shake256__256__generic_8h.html#a8b50c97550145cf32343d6d27c45e02d">More...</a><br /></td></tr>
-<tr class="separator:a8b50c97550145cf32343d6d27c45e02d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a75213fade96ac223d21923a93e34e095"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="override__shake256__256__generic_8h.html#a75213fade96ac223d21923a93e34e095">xmss_shake256_256_finalize</a> (void *context, <a class="el" href="structXmssValue256.html">XmssValue256</a> *digest)</td></tr>
-<tr class="memdesc:a75213fade96ac223d21923a93e34e095"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generic digest finalize function. Outputs the digest and disposes the context.  <a href="override__shake256__256__generic_8h.html#a75213fade96ac223d21923a93e34e095">More...</a><br /></td></tr>
-<tr class="separator:a75213fade96ac223d21923a93e34e095"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb178135508a17b1ab65857fe631dcf3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="override__shake256__256__generic_8h.html#aeb178135508a17b1ab65857fe631dcf3">xmss_shake256_256_init</a> (void **context)</td></tr>
+<tr class="memdesc:aeb178135508a17b1ab65857fe631dcf3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generic digest initialization function. Outputs a context for use by the update and finalize functions. The supplier of the generic digest override has full control over the context; the returned context is treated as opaque by the XMSS library.  <a href="override__shake256__256__generic_8h.html#aeb178135508a17b1ab65857fe631dcf3">More...</a><br /></td></tr>
+<tr class="separator:aeb178135508a17b1ab65857fe631dcf3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a52f7f8853fc979bddccae3328cc75b8f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="override__shake256__256__generic_8h.html#a52f7f8853fc979bddccae3328cc75b8f">xmss_shake256_256_update</a> (void *context, const uint8_t *data, size_t data_length, volatile size_t *bytes_processed)</td></tr>
+<tr class="memdesc:a52f7f8853fc979bddccae3328cc75b8f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generic digest update function. Updates the internal hash state for a single digest calculation with the additional data supplied.  <a href="override__shake256__256__generic_8h.html#a52f7f8853fc979bddccae3328cc75b8f">More...</a><br /></td></tr>
+<tr class="separator:a52f7f8853fc979bddccae3328cc75b8f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a676e5ae7f0b544c003aa7275bf810d99"><td class="memItemLeft" align="right" valign="top"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="override__shake256__256__generic_8h.html#a676e5ae7f0b544c003aa7275bf810d99">xmss_shake256_256_finalize</a> (void *context, <a class="el" href="structXmssValue256.html">XmssValue256</a> *digest)</td></tr>
+<tr class="memdesc:a676e5ae7f0b544c003aa7275bf810d99"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generic digest finalize function. Outputs the digest and disposes the context.  <a href="override__shake256__256__generic_8h.html#a676e5ae7f0b544c003aa7275bf810d99">More...</a><br /></td></tr>
+<tr class="separator:a676e5ae7f0b544c003aa7275bf810d99"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Prototypes for the SHAKE256/256 hash function override using the generic interface. </p>
@@ -167,14 +165,14 @@ Functions</h2></td></tr>
 <p>Include this file in your override implementation for SHAKE256/256 using the generic digest interface.</p>
 <p>Compile the library with CMake as follows: </p><div class="fragment"><div class="line">cmake -DXMSS_SHAKE256_256=OverrideGeneric</div>
 </div><!-- fragment --> </div><h2 class="groupheader">Function Documentation</h2>
-<a id="a75213fade96ac223d21923a93e34e095"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a75213fade96ac223d21923a93e34e095">&#9670;&nbsp;</a></span>xmss_shake256_256_finalize()</h2>
+<a id="a676e5ae7f0b544c003aa7275bf810d99"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a676e5ae7f0b544c003aa7275bf810d99">&#9670;&nbsp;</a></span>xmss_shake256_256_finalize()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void xmss_shake256_256_finalize </td>
+          <td class="memname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a> xmss_shake256_256_finalize </td>
           <td>(</td>
           <td class="paramtype">void *&#160;</td>
           <td class="paramname"><em>context</em>, </td>
@@ -197,47 +195,66 @@ Functions</h2></td></tr>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">context</td><td>An opaque context, i.e., the result of the most recent call to the initialization function on this thread. </td></tr>
-    <tr><td class="paramdir">[out]</td><td class="paramname">digest</td><td>The output of the hash function. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">digest</td><td>The output of the hash function.</td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="generic__digest_8h.html#add2e437e8e105180243e77cd1a807a78" title="Generic digest finalize function. Outputs the digest and disposes the context.">XmssGenericDigestFinalize</a></dd></dl>
+<dl class="retval"><dt>Return values</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969" title="Success.">XMSS_OKAY</a></td><td>on success. </td></tr>
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8acc1d8bf6169dcf45863f0373c6e97a91" title="A fault was detected.">XMSS_ERR_FAULT_DETECTED</a></td><td>if the implementation has detected a bit error. (The return value may be ignored in the signing functions which are not designed to resist fault injection attacks.) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="generic__digest_8h.html#ae642774f7ce7a1c2a1161d7473d15857" title="Generic digest finalize function. Outputs the digest and disposes the context.">XmssGenericDigestFinalize</a></dd></dl>
 <p>This is the specialization for the SHAKE256/256 algorithm. </p>
 
 </div>
 </div>
-<a id="aed1b9b1b7c27734cb4c092b49ef5f31e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aed1b9b1b7c27734cb4c092b49ef5f31e">&#9670;&nbsp;</a></span>xmss_shake256_256_init()</h2>
+<a id="aeb178135508a17b1ab65857fe631dcf3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb178135508a17b1ab65857fe631dcf3">&#9670;&nbsp;</a></span>xmss_shake256_256_init()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void* xmss_shake256_256_init </td>
+          <td class="memname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a> xmss_shake256_256_init </td>
           <td>(</td>
-          <td class="paramtype">void&#160;</td>
-          <td class="paramname"></td><td>)</td>
+          <td class="paramtype">void **&#160;</td>
+          <td class="paramname"><em>context</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Generic digest initialization function. Returns a context for use by the update and finalize functions. The supplier of the generic digest override has full control over the context; the returned context is treated as opaque by the XMSS library. </p>
+<p>Generic digest initialization function. Outputs a context for use by the update and finalize functions. The supplier of the generic digest override has full control over the context; the returned context is treated as opaque by the XMSS library. </p>
 <p>The library will eventually call the finalize function exactly once for this context.</p>
-<dl class="section return"><dt>Returns</dt><dd>An opaque context (may be NULL) for a single digest calculation. </dd></dl>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="generic__digest_8h.html#acd45e49e41f0f0776f668656d8d0b477" title="Generic digest initialization function. Returns a context for use by the update and finalize function...">XmssGenericDigestInit</a></dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[out]</td><td class="paramname">context</td><td>Opaque pointer to an ininitalized hash context.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Return values</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969" title="Success.">XMSS_OKAY</a></td><td>on success. </td></tr>
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8acc1d8bf6169dcf45863f0373c6e97a91" title="A fault was detected.">XMSS_ERR_FAULT_DETECTED</a></td><td>if the implementation has detected a bit error. (The return value may be ignored in the signing functions which are not designed to resist fault injection attacks.) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="generic__digest_8h.html#a56fd5eb37d7f41ce80121d1895de47aa" title="Generic digest initialization function. Outputs a context for use by the update and finalize function...">XmssGenericDigestInit</a></dd></dl>
 <p>This is the specialization for the SHAKE256/256 algorithm. </p>
 
 </div>
 </div>
-<a id="a8b50c97550145cf32343d6d27c45e02d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8b50c97550145cf32343d6d27c45e02d">&#9670;&nbsp;</a></span>xmss_shake256_256_update()</h2>
+<a id="a52f7f8853fc979bddccae3328cc75b8f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52f7f8853fc979bddccae3328cc75b8f">&#9670;&nbsp;</a></span>xmss_shake256_256_update()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void xmss_shake256_256_update </td>
+          <td class="memname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a> xmss_shake256_256_update </td>
           <td>(</td>
           <td class="paramtype">void *&#160;</td>
           <td class="paramname"><em>context</em>, </td>
@@ -252,7 +269,13 @@ Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">size_t&#160;</td>
-          <td class="paramname"><em>data_length</em>&#160;</td>
+          <td class="paramname"><em>data_length</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">volatile size_t *&#160;</td>
+          <td class="paramname"><em>bytes_processed</em>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -268,10 +291,18 @@ Functions</h2></td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">context</td><td>An opaque context, i.e., the result of the most recent call to the initialization function on this thread. </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">data</td><td>The byte stream of additional data to be included in the message; may be NULL if and only if <code>data_length</code> is zero. </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">data_length</td><td>The number of bytes pointed to by <code>data</code>. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">bytes_processed</td><td>Optional pointer where the number of bytes processed will be written.</td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section see"><dt>See also</dt><dd><a class="el" href="generic__digest_8h.html#a8dda490fe943bf272daa67e0843f8146" title="Generic digest update function. Updates the internal hash state for a single digest calculation with ...">XmssGenericDigestUpdate</a></dd></dl>
+<dl class="retval"><dt>Return values</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969" title="Success.">XMSS_OKAY</a></td><td>on success. </td></tr>
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8acc1d8bf6169dcf45863f0373c6e97a91" title="A fault was detected.">XMSS_ERR_FAULT_DETECTED</a></td><td>if the implementation has detected a bit error. (The return value may be ignored in the signing functions which are not designed to resist fault injection attacks.) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>See also</dt><dd><a class="el" href="generic__digest_8h.html#a0d7e3e6e04a14fe2da8538e60a4ff356" title="Generic digest update function. Updates the internal hash state for a single digest calculation with ...">XmssGenericDigestUpdate</a></dd></dl>
 <p>This is the specialization for the SHAKE256/256 algorithm. </p>
 
 </div>

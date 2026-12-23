@@ -62,7 +62,7 @@
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr style="height: 56px;">
-  <td id="projectlogo"><img alt="Logo" src="FOX-CRYPTO.png"/></td>
+  <td id="projectlogo"><img alt="Logo" src="sentyron-light.svg"/></td>
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">XMSS Library
    </div>
@@ -131,16 +131,14 @@ $(document).ready(function(){initNavTree('override__sha256__internal_8h.html',''
 <p>Prototype for the SHA-256 hash function override using the internal interface.  
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &lt;stdint.h&gt;</code><br />
-<code>#include &quot;<a class="el" href="types_8h_source.html">types.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="types_8h.html">types.h</a>&quot;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for override_sha256_internal.h:</div>
 <div class="dyncontent">
 <div class="center"><iframe scrolling="no" frameborder="0" src="override__sha256__internal_8h__incl.svg" width="320" height="262"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe>
 </div>
 </div>
-</div>
-<p><a href="override__sha256__internal_8h_source.html">Go to the source code of this file.</a></p>
-<table class="memberdecls">
+</div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="define-members"></a>
 Macros</h2></td></tr>
 <tr class="memitem:a7bcd5a41db6ef12e5518f9b4cdc62bf0"><td class="memItemLeft" align="right" valign="top"><a id="a7bcd5a41db6ef12e5518f9b4cdc62bf0"></a>
@@ -150,9 +148,9 @@ Macros</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a936810ed42f65439a14735cf7e04bda3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="override__sha256__internal_8h.html#a936810ed42f65439a14735cf7e04bda3">xmss_sha256_process_block</a> (<a class="el" href="structXmssNativeValue256.html">XmssNativeValue256</a> *Hi, const uint32_t *Mi)</td></tr>
-<tr class="memdesc:a936810ed42f65439a14735cf7e04bda3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Update the intermediate SHA-256 hash value $H_i$ by processing a single, additional message block $M_i$.  <a href="override__sha256__internal_8h.html#a936810ed42f65439a14735cf7e04bda3">More...</a><br /></td></tr>
-<tr class="separator:a936810ed42f65439a14735cf7e04bda3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a54ef11559ceab5a869168b3b9cfe8a08"><td class="memItemLeft" align="right" valign="top"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="override__sha256__internal_8h.html#a54ef11559ceab5a869168b3b9cfe8a08">xmss_sha256_process_block</a> (<a class="el" href="structXmssNativeValue256.html">XmssNativeValue256</a> *Hi, const uint32_t *Mi)</td></tr>
+<tr class="memdesc:a54ef11559ceab5a869168b3b9cfe8a08"><td class="mdescLeft">&#160;</td><td class="mdescRight">Update the intermediate SHA-256 hash value $H_i$ by processing a single, additional message block $M_i$.  <a href="override__sha256__internal_8h.html#a54ef11559ceab5a869168b3b9cfe8a08">More...</a><br /></td></tr>
+<tr class="separator:a54ef11559ceab5a869168b3b9cfe8a08"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Prototype for the SHA-256 hash function override using the internal interface. </p>
@@ -169,15 +167,16 @@ Functions</h2></td></tr>
 </ul>
 <p>This interface prevents unnecessary copying of memory, unnecessary byte swapping, and alignment issues.</p>
 <p>Compile the library with CMake as follows: </p><div class="fragment"><div class="line">cmake -DXMSS_SHA256=OverrideInternal</div>
-</div><!-- fragment --> </div><h2 class="groupheader">Function Documentation</h2>
-<a id="a936810ed42f65439a14735cf7e04bda3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a936810ed42f65439a14735cf7e04bda3">&#9670;&nbsp;</a></span>xmss_sha256_process_block()</h2>
+</div><!-- fragment --><p>To ensure single-fault tolerance, implementations of these functions should implement their own fault detection and only return XMSS_OKAY if no faults occurred. The return value of these function is not checked redundantly to not unduly hinder performance. </p>
+</div><h2 class="groupheader">Function Documentation</h2>
+<a id="a54ef11559ceab5a869168b3b9cfe8a08"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a54ef11559ceab5a869168b3b9cfe8a08">&#9670;&nbsp;</a></span>xmss_sha256_process_block()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">void xmss_sha256_process_block </td>
+          <td class="memname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a> xmss_sha256_process_block </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structXmssNativeValue256.html">XmssNativeValue256</a> *&#160;</td>
           <td class="paramname"><em>Hi</em>, </td>
@@ -202,7 +201,14 @@ Functions</h2></td></tr>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in,out]</td><td class="paramname">Hi</td><td>Intermediate hash value $H_i$ in native form. </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">Mi</td><td>Message block $M_i$ in native form (uint32_t[16] == 64 bytes). </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">Mi</td><td>Message block $M_i$ in native form (uint32_t[16] == 64 bytes).</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Return values</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969" title="Success.">XMSS_OKAY</a></td><td>Success. </td></tr>
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8acc1d8bf6169dcf45863f0373c6e97a91" title="A fault was detected.">XMSS_ERR_FAULT_DETECTED</a></td><td>A bit error was detected. (Note that bit errors can also cause different errors or segfaults.) </td></tr>
   </table>
   </dd>
 </dl>

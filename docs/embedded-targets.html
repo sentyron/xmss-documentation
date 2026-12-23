@@ -62,7 +62,7 @@
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr style="height: 56px;">
-  <td id="projectlogo"><img alt="Logo" src="FOX-CRYPTO.png"/></td>
+  <td id="projectlogo"><img alt="Logo" src="sentyron-light.svg"/></td>
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">XMSS Library
    </div>
@@ -125,45 +125,45 @@ $(document).ready(function(){initNavTree('embedded-targets.html',''); initResiza
 </div><!--header-->
 <div class="contents">
 <div class="toc"><h3>Table of Contents</h3>
-<ul><li class="level1"><a href="#autotoc_md40">Example platform</a></li>
-<li class="level1"><a href="#autotoc_md41">Reducing size</a><ul><li class="level2"><a href="#autotoc_md42">Build type</a></li>
-<li class="level2"><a href="#autotoc_md43">Verification only</a></li>
-<li class="level2"><a href="#autotoc_md44">Disabling algorithms</a></li>
-<li class="level2"><a href="#autotoc_md45">Optimizing algorithms</a></li>
+<ul><li class="level1"><a href="#autotoc_md43">Example platform</a></li>
+<li class="level1"><a href="#autotoc_md44">Reducing size</a><ul><li class="level2"><a href="#autotoc_md45">Build type</a></li>
+<li class="level2"><a href="#autotoc_md46">Verification only</a></li>
+<li class="level2"><a href="#autotoc_md47">Disabling algorithms</a></li>
+<li class="level2"><a href="#autotoc_md48">Optimizing algorithms</a></li>
 </ul>
 </li>
-<li class="level1"><a href="#autotoc_md46">Summary</a></li>
+<li class="level1"><a href="#autotoc_md49">Summary</a></li>
 </ul>
 </div>
-<div class="textblock"><p><a class="anchor" id="md__home_gitlab_runner_builds_Ybiz_PBn_0_crypto_xmss_documentation_build_docs_0120_embedded_targets"></a></p>
+<div class="textblock"><p><a class="anchor" id="md__home_gitlab_runner_builds_Ybiz_PBnx_0_crypto_xmss_documentation_build_docs_0120_embedded_targets"></a></p>
 <p>This document provides guidelines for building the library targeting (small) embedded systems.</p>
-<h1><a class="anchor" id="autotoc_md40"></a>
+<h1><a class="anchor" id="autotoc_md43"></a>
 Example platform</h1>
 <p>As an example, we consider an ARM Cortex-M controller.</p>
 <p>On Ubuntu, the <code>gcc-arm-none-eabi</code> cross-compiler can be used to target the controller. This would lead to configuring the library using:</p>
 <div class="fragment"><div class="line">cmake -DCMAKE_C_COMPILER=arm-none-eabi-gcc .</div>
 </div><!-- fragment --><p>The platform, like most embedded platforms, does not provide all the standard C functionality such as file IO. <code>newlib</code> can be used to provide a minimum set of C functions. A default build would fail due to the absence of any IO-related C functions. This can be resolved adding one more configuration option:</p>
 <div class="fragment"><div class="line">cmake -DCMAKE_C_COMPILER=arm-none-eabi-gcc -DCMAKE_EXE_LINKER_FLAGS=--specs=nosys.specs .</div>
-</div><!-- fragment --><h1><a class="anchor" id="autotoc_md41"></a>
+</div><!-- fragment --><h1><a class="anchor" id="autotoc_md44"></a>
 Reducing size</h1>
 <p>Embedded systems usually have limited amounts of memory, especially when the library is built as part of a small boot loader.</p>
-<h2><a class="anchor" id="autotoc_md42"></a>
+<h2><a class="anchor" id="autotoc_md45"></a>
 Build type</h2>
 <p>The following additional <code>cmake</code> option can be used to optimize the library for size:</p>
 <div class="fragment"><div class="line">cmake -DCMAKE_BUILD_TYPE=MinSizeRel .</div>
-</div><!-- fragment --><h2><a class="anchor" id="autotoc_md43"></a>
+</div><!-- fragment --><h2><a class="anchor" id="autotoc_md46"></a>
 Verification only</h2>
 <p>If the library is only going to be used for verification (which is the case for boot loaders), then you can disable building any of the signing code with:</p>
 <div class="fragment"><div class="line">cmake -DXMSS_ENABLE_SIGNING=OFF .</div>
-</div><!-- fragment --><h2><a class="anchor" id="autotoc_md44"></a>
+</div><!-- fragment --><h2><a class="anchor" id="autotoc_md47"></a>
 Disabling algorithms</h2>
 <p>If it is known in advance that only one hash algorithm is going to be used by the signer, then disabling the other algorithm reduces the size of the library. See <a class="el" href="hash-optimization.html">Hash optimization</a>.</p>
 <p>For example, if only the SHA-256 algorithm will be used then configure the library with:</p>
 <div class="fragment"><div class="line">cmake -DXMSS_SHAKE256_256=Disabled .</div>
-</div><!-- fragment --><h2><a class="anchor" id="autotoc_md45"></a>
+</div><!-- fragment --><h2><a class="anchor" id="autotoc_md48"></a>
 Optimizing algorithms</h2>
 <p>See <a class="el" href="hash-optimization.html">Hash optimization</a> on how to replace the default implementation of a hash algorithm with an override that could both increase the performance as well as reduce the size of the library.</p>
-<h1><a class="anchor" id="autotoc_md46"></a>
+<h1><a class="anchor" id="autotoc_md49"></a>
 Summary</h1>
 <p>Given the example platform and boot loader use case, we could configure the library as follows to reduce its size:</p>
 <div class="fragment"><div class="line">cmake \</div>

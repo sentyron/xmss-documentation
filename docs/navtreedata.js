@@ -26,9 +26,9 @@ var NAVTREE =
 [
   [ "XMSS Library", "index.html", [
     [ "Public key authentication", "public-key-authentication.html", [
-      [ "Version", "index.html#autotoc_md52", null ],
-      [ "License", "index.html#autotoc_md53", null ],
-      [ "Documentation", "index.html#autotoc_md54", null ],
+      [ "Version", "index.html#autotoc_md55", null ],
+      [ "License", "index.html#autotoc_md56", null ],
+      [ "Documentation", "index.html#autotoc_md57", null ],
       [ "Root of trust", "public-key-authentication.html#autotoc_md0", null ],
       [ "Multiple roots of trust", "public-key-authentication.html#autotoc_md1", null ],
       [ "Public key confidentiality", "public-key-authentication.html#autotoc_md2", null ]
@@ -71,51 +71,57 @@ var NAVTREE =
       [ "Disabling a hash algorithm", "hash-optimization.html#autotoc_md27", null ],
       [ "Overriding a hash algorithm", "hash-optimization.html#autotoc_md28", null ]
     ] ],
-    [ "Secure boolean functions", "secure-boolean-functions.html", [
-      [ "Problem definition", "secure-boolean-functions.html#autotoc_md29", null ],
-      [ "Rationale for using Hamming codes", "secure-boolean-functions.html#autotoc_md30", [
-        [ "Rationale for not using a value with all bits 0", "secure-boolean-functions.html#autotoc_md31", null ],
-        [ "Relation to functions returning an error code", "secure-boolean-functions.html#autotoc_md32", null ],
-        [ "Rationale for using 8-bit values on 32/64-bit platforms", "secure-boolean-functions.html#autotoc_md33", null ]
-      ] ],
-      [ "Conclusion", "secure-boolean-functions.html#autotoc_md34", null ]
-    ] ],
-    [ "Secure conditional branches", "secure-conditional-branches.html", [
-      [ "Problem definition", "secure-conditional-branches.html#autotoc_md35", null ],
-      [ "Secret data", "secure-conditional-branches.html#autotoc_md36", null ],
-      [ "Single branches", "secure-conditional-branches.html#autotoc_md37", null ],
-      [ "Signing API", "secure-conditional-branches.html#autotoc_md38", null ],
-      [ "Verification API", "secure-conditional-branches.html#autotoc_md39", null ]
-    ] ],
-    [ "Embedded targets", "embedded-targets.html", [
-      [ "Example platform", "embedded-targets.html#autotoc_md40", null ],
-      [ "Reducing size", "embedded-targets.html#autotoc_md41", [
-        [ "Build type", "embedded-targets.html#autotoc_md42", null ],
-        [ "Verification only", "embedded-targets.html#autotoc_md43", null ],
-        [ "Disabling algorithms", "embedded-targets.html#autotoc_md44", null ],
-        [ "Optimizing algorithms", "embedded-targets.html#autotoc_md45", null ]
-      ] ],
-      [ "Summary", "embedded-targets.html#autotoc_md46", null ]
-    ] ],
-    [ "Library versioning", "library-versioning.html", [
-      [ "Version numbering", "library-versioning.html#autotoc_md47", null ],
-      [ "Static or dynamic", "library-versioning.html#autotoc_md48", null ],
-      [ "Checking the library version", "library-versioning.html#autotoc_md49", [
-        [ "Compile-time", "library-versioning.html#autotoc_md50", null ],
-        [ "Runtime", "library-versioning.html#autotoc_md51", null ]
+    [ "Choosing the tree height", "tree-height.html", [
+      [ "Number of signatures", "tree-height.html#autotoc_md29", [
+        [ "Determining the number of signatures required", "tree-height.html#autotoc_md30", null ],
+        [ "Selecting the tree height", "tree-height.html#autotoc_md31", null ]
       ] ]
     ] ],
-    [ "Classes", "annotated.html", [
-      [ "Class List", "annotated.html", "annotated_dup" ],
-      [ "Class Index", "classes.html", null ],
-      [ "Class Members", "functions.html", [
+    [ "Secure boolean functions", "secure-boolean-functions.html", [
+      [ "Problem definition", "secure-boolean-functions.html#autotoc_md32", null ],
+      [ "Rationale for using Hamming codes", "secure-boolean-functions.html#autotoc_md33", [
+        [ "Rationale for not using a value with all bits 0", "secure-boolean-functions.html#autotoc_md34", null ],
+        [ "Relation to functions returning an error code", "secure-boolean-functions.html#autotoc_md35", null ],
+        [ "Rationale for using 8-bit values on 32/64-bit platforms", "secure-boolean-functions.html#autotoc_md36", null ]
+      ] ],
+      [ "Conclusion", "secure-boolean-functions.html#autotoc_md37", null ]
+    ] ],
+    [ "Secure conditional branches", "secure-conditional-branches.html", [
+      [ "Problem definition", "secure-conditional-branches.html#autotoc_md38", null ],
+      [ "Secret data", "secure-conditional-branches.html#autotoc_md39", null ],
+      [ "Single branches", "secure-conditional-branches.html#autotoc_md40", null ],
+      [ "Signing API", "secure-conditional-branches.html#autotoc_md41", null ],
+      [ "Verification API", "secure-conditional-branches.html#autotoc_md42", null ]
+    ] ],
+    [ "Embedded targets", "embedded-targets.html", [
+      [ "Example platform", "embedded-targets.html#autotoc_md43", null ],
+      [ "Reducing size", "embedded-targets.html#autotoc_md44", [
+        [ "Build type", "embedded-targets.html#autotoc_md45", null ],
+        [ "Verification only", "embedded-targets.html#autotoc_md46", null ],
+        [ "Disabling algorithms", "embedded-targets.html#autotoc_md47", null ],
+        [ "Optimizing algorithms", "embedded-targets.html#autotoc_md48", null ]
+      ] ],
+      [ "Summary", "embedded-targets.html#autotoc_md49", null ]
+    ] ],
+    [ "Library versioning", "library-versioning.html", [
+      [ "Version numbering", "library-versioning.html#autotoc_md50", null ],
+      [ "Static or dynamic", "library-versioning.html#autotoc_md51", null ],
+      [ "Checking the library version", "library-versioning.html#autotoc_md52", [
+        [ "Compile-time", "library-versioning.html#autotoc_md53", null ],
+        [ "Runtime", "library-versioning.html#autotoc_md54", null ]
+      ] ]
+    ] ],
+    [ "Data Structures", "annotated.html", [
+      [ "Data Structures", "annotated.html", "annotated_dup" ],
+      [ "Data Structure Index", "classes.html", null ],
+      [ "Data Fields", "functions.html", [
         [ "All", "functions.html", null ],
         [ "Variables", "functions_vars.html", null ]
       ] ]
     ] ],
     [ "Files", "files.html", [
       [ "File List", "files.html", "files_dup" ],
-      [ "File Members", "globals.html", [
+      [ "Globals", "globals.html", [
         [ "All", "globals.html", null ],
         [ "Functions", "globals_func.html", null ],
         [ "Typedefs", "globals_type.html", null ],
@@ -130,7 +136,7 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "annotated.html",
-"types_8h.html#ae28a452b1a628877fd2fa9eb9502af68ad1b1f2a803061e2a0a263e5113442b6f"
+"types_8h.html#ae28a452b1a628877fd2fa9eb9502af68ad17965ba38965296e7ff729215ce6c21"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';

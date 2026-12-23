@@ -62,7 +62,7 @@
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr style="height: 56px;">
-  <td id="projectlogo"><img alt="Logo" src="FOX-CRYPTO.png"/></td>
+  <td id="projectlogo"><img alt="Logo" src="sentyron-light.svg"/></td>
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">XMSS Library
    </div>
@@ -130,18 +130,16 @@ $(document).ready(function(){initNavTree('verification_8h.html',''); initResizab
 
 <p>Public API for the XMSS verification library.  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &quot;<a class="el" href="opaque__structures_8h_source.html">opaque_structures.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="structures_8h_source.html">structures.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="types_8h_source.html">types.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="opaque__structures_8h.html">opaque_structures.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="structures_8h.html">structures.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="types_8h.html">types.h</a>&quot;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for verification.h:</div>
 <div class="dyncontent">
 <div class="center"><iframe scrolling="no" frameborder="0" src="verification_8h__incl.svg" width="351" height="411"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe>
 </div>
 </div>
-</div>
-<p><a href="verification_8h_source.html">Go to the source code of this file.</a></p>
-<table class="memberdecls">
+</div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="define-members"></a>
 Macros</h2></td></tr>
 <tr class="memitem:a911476bad5dfc311cf4e4c82a6168298"><td class="memItemLeft" align="right" valign="top"><a id="a911476bad5dfc311cf4e4c82a6168298"></a>
@@ -157,15 +155,62 @@ Functions</h2></td></tr>
 <tr class="memitem:a1a4ea7ae36af9eb2f89d4927afbe5cc0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="verification_8h.html#a1a4ea7ae36af9eb2f89d4927afbe5cc0">xmss_verification_update</a> (<a class="el" href="unionXmssVerificationContext.html">XmssVerificationContext</a> *context, const uint8_t *part, size_t part_length, const uint8_t *volatile *part_verify)</td></tr>
 <tr class="memdesc:a1a4ea7ae36af9eb2f89d4927afbe5cc0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Update the verification context with the next chunk of the message.  <a href="verification_8h.html#a1a4ea7ae36af9eb2f89d4927afbe5cc0">More...</a><br /></td></tr>
 <tr class="separator:a1a4ea7ae36af9eb2f89d4927afbe5cc0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a98b217de5429db4ef2dd3b5c3af77fa6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="verification_8h.html#a98b217de5429db4ef2dd3b5c3af77fa6">xmss_verification_check</a> (<a class="el" href="unionXmssVerificationContext.html">XmssVerificationContext</a> *context, const <a class="el" href="structXmssPublicKey.html">XmssPublicKey</a> *public_key)</td></tr>
-<tr class="memdesc:a98b217de5429db4ef2dd3b5c3af77fa6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Perform a single validation of the message signature.  <a href="verification_8h.html#a98b217de5429db4ef2dd3b5c3af77fa6">More...</a><br /></td></tr>
-<tr class="separator:a98b217de5429db4ef2dd3b5c3af77fa6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a17cc0cae8c8c2c56415f4fe4fa9f9124"><td class="memItemLeft" align="right" valign="top"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="verification_8h.html#a17cc0cae8c8c2c56415f4fe4fa9f9124">xmss_verification_check</a> (<a class="el" href="unionXmssVerificationContext.html">XmssVerificationContext</a> *context, const <a class="el" href="structXmssPublicKey.html">XmssPublicKey</a> *public_key, size_t message_length)</td></tr>
+<tr class="memdesc:a17cc0cae8c8c2c56415f4fe4fa9f9124"><td class="mdescLeft">&#160;</td><td class="mdescRight">Perform a single validation of the message signature.  <a href="verification_8h.html#a17cc0cae8c8c2c56415f4fe4fa9f9124">More...</a><br /></td></tr>
+<tr class="separator:a17cc0cae8c8c2c56415f4fe4fa9f9124"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a55ac8a3c1dd052eb21080ded6a4003f1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="verification_8h.html#a55ac8a3c1dd052eb21080ded6a4003f1">xmss_leaf_index_of_signature</a> (uint32_t *leaf_index, const <a class="el" href="structXmssSignature.html">XmssSignature</a> *signature)</td></tr>
+<tr class="memdesc:a55ac8a3c1dd052eb21080ded6a4003f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Obtain the leaf index of a signature.  <a href="verification_8h.html#a55ac8a3c1dd052eb21080ded6a4003f1">More...</a><br /></td></tr>
+<tr class="separator:a55ac8a3c1dd052eb21080ded6a4003f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Public API for the XMSS verification library. </p>
 </div><h2 class="groupheader">Function Documentation</h2>
-<a id="a98b217de5429db4ef2dd3b5c3af77fa6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a98b217de5429db4ef2dd3b5c3af77fa6">&#9670;&nbsp;</a></span>xmss_verification_check()</h2>
+<a id="a55ac8a3c1dd052eb21080ded6a4003f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a55ac8a3c1dd052eb21080ded6a4003f1">&#9670;&nbsp;</a></span>xmss_leaf_index_of_signature()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a> xmss_leaf_index_of_signature </td>
+          <td>(</td>
+          <td class="paramtype">uint32_t *&#160;</td>
+          <td class="paramname"><em>leaf_index</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structXmssSignature.html">XmssSignature</a> *&#160;</td>
+          <td class="paramname"><em>signature</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Obtain the leaf index of a signature. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[out]</td><td class="paramname">leaf_index</td><td>The leaf index in <code>signature</code> (using native endianness). </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">signature</td><td>The signature to query. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Return values</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969" title="Success.">XMSS_OKAY</a></td><td>The <code>leaf_index</code> was extracted successfully. </td></tr>
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a9f393664fc1db7721e05ffd65ad3dcb0" title="An unexpected NULL pointer was passed.">XMSS_ERR_NULL_POINTER</a></td><td>A NULL pointer was passed. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a17cc0cae8c8c2c56415f4fe4fa9f9124"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a17cc0cae8c8c2c56415f4fe4fa9f9124">&#9670;&nbsp;</a></span>xmss_verification_check()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -180,7 +225,13 @@ Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">const <a class="el" href="structXmssPublicKey.html">XmssPublicKey</a> *&#160;</td>
-          <td class="paramname"><em>public_key</em>&#160;</td>
+          <td class="paramname"><em>public_key</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t&#160;</td>
+          <td class="paramname"><em>message_length</em>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -197,6 +248,7 @@ Functions</h2></td></tr>
   <table class="params">
     <tr><td class="paramdir">[out]</td><td class="paramname">context</td><td>The context for the signature verification. </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">public_key</td><td>The public key to verify the signature against. This is used to mitigate fault injection. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">message_length</td><td>The total message length. This is used to mitigate fault injection, and aims to protect against bypassing chunks in the verification process.</td></tr>
   </table>
   </dd>
 </dl>
@@ -328,7 +380,7 @@ Functions</h2></td></tr>
   <table class="retval">
     <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969" title="Success.">XMSS_OKAY</a></td><td><code>context</code> was updated successfully. </td></tr>
     <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a9f393664fc1db7721e05ffd65ad3dcb0" title="An unexpected NULL pointer was passed.">XMSS_ERR_NULL_POINTER</a></td><td>A NULL pointer was passed. </td></tr>
-    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8afc77b1116832b3aebf747a87fe50ddc7" title="The passed context is in an incorrect state.">XMSS_ERR_BAD_CONTEXT</a></td><td>Either <code>context</code> was not initialized correctly, or <a class="el" href="verification_8h.html#a98b217de5429db4ef2dd3b5c3af77fa6" title="Perform a single validation of the message signature.">xmss_verification_check()</a> was already called. </td></tr>
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8afc77b1116832b3aebf747a87fe50ddc7" title="The passed context is in an incorrect state.">XMSS_ERR_BAD_CONTEXT</a></td><td>Either <code>context</code> was not initialized correctly, or <a class="el" href="verification_8h.html#a17cc0cae8c8c2c56415f4fe4fa9f9124" title="Perform a single validation of the message signature.">xmss_verification_check()</a> was already called. </td></tr>
     <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8acc1d8bf6169dcf45863f0373c6e97a91" title="A fault was detected.">XMSS_ERR_FAULT_DETECTED</a></td><td>A bit error was detected. (Note that bit errors can also cause different errors or segfaults.) </td></tr>
   </table>
   </dd>

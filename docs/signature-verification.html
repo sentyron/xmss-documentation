@@ -62,7 +62,7 @@
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr style="height: 56px;">
-  <td id="projectlogo"><img alt="Logo" src="FOX-CRYPTO.png"/></td>
+  <td id="projectlogo"><img alt="Logo" src="sentyron-light.svg"/></td>
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">XMSS Library
    </div>
@@ -139,7 +139,7 @@ $(document).ready(function(){initNavTree('signature-verification.html',''); init
 <li class="level1"><a href="#autotoc_md12">Conclusion</a></li>
 </ul>
 </div>
-<div class="textblock"><p><a class="anchor" id="md__home_gitlab_runner_builds_Ybiz_PBn_0_crypto_xmss_documentation_build_docs_0020_signature_verification"></a></p>
+<div class="textblock"><p><a class="anchor" id="md__home_gitlab_runner_builds_Ybiz_PBnx_0_crypto_xmss_documentation_build_docs_0020_signature_verification"></a></p>
 <p>The API for verifying a signature consists of three calls, <code>xmss_verification_init</code>, <code>xmss_verification_update</code> and <code>xmss_verification_check</code>. This document details their use and provides guidance on how to properly verify a signature in your code.</p>
 <dl class="section warning"><dt>Warning</dt><dd>Despite the examples given in this document, it is beyond the scope of this XMSS library to provide a specific resilient implementation of signature verification; it depends on details of the underlying hardware. It also depends on implementation details of the compiler; optimizations usually need to be turned off and it matters if the branching is on a positive or on a negative verification result. The latter can sometimes be controlled by inverting the condition and using nested if-statements; some compilers support <code>__builtin_expect</code> to control the branching strategy.</dd>
 <dd>
@@ -182,7 +182,7 @@ Example: Simple verification</h2>
 <div class="line">    {</div>
 <div class="line">        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line">    }</div>
-<div class="line">    <span class="keywordflow">if</span> (<a class="code" href="verification_8h.html#a98b217de5429db4ef2dd3b5c3af77fa6">xmss_verification_check</a>(&amp;context, public_key) != <a class="code" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969">XMSS_OKAY</a>)</div>
+<div class="line">    <span class="keywordflow">if</span> (<a class="code" href="verification_8h.html#a17cc0cae8c8c2c56415f4fe4fa9f9124">xmss_verification_check</a>(&amp;context, public_key, data_length) != <a class="code" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969">XMSS_OKAY</a>)</div>
 <div class="line">    {</div>
 <div class="line">        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line">    }</div>
@@ -192,9 +192,9 @@ Example: Simple verification</h2>
 <div class="ttc" id="astructXmssSignature_html"><div class="ttname"><a href="structXmssSignature.html">XmssSignature</a></div><div class="ttdoc">Exportable format for a signature.</div><div class="ttdef"><b>Definition:</b> structures.h:160</div></div>
 <div class="ttc" id="atypes_8h_html_a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969"><div class="ttname"><a href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969">XMSS_OKAY</a></div><div class="ttdeci">@ XMSS_OKAY</div><div class="ttdoc">Success.</div><div class="ttdef"><b>Definition:</b> types.h:114</div></div>
 <div class="ttc" id="aunionXmssVerificationContext_html"><div class="ttname"><a href="unionXmssVerificationContext.html">XmssVerificationContext</a></div><div class="ttdoc">The context for signature verification.</div><div class="ttdef"><b>Definition:</b> structures.h:267</div></div>
+<div class="ttc" id="averification_8h_html_a17cc0cae8c8c2c56415f4fe4fa9f9124"><div class="ttname"><a href="verification_8h.html#a17cc0cae8c8c2c56415f4fe4fa9f9124">xmss_verification_check</a></div><div class="ttdeci">XmssError xmss_verification_check(XmssVerificationContext *context, const XmssPublicKey *public_key, size_t message_length)</div><div class="ttdoc">Perform a single validation of the message signature.</div></div>
 <div class="ttc" id="averification_8h_html_a1a4ea7ae36af9eb2f89d4927afbe5cc0"><div class="ttname"><a href="verification_8h.html#a1a4ea7ae36af9eb2f89d4927afbe5cc0">xmss_verification_update</a></div><div class="ttdeci">XmssError xmss_verification_update(XmssVerificationContext *context, const uint8_t *part, size_t part_length, const uint8_t *volatile *part_verify)</div><div class="ttdoc">Update the verification context with the next chunk of the message.</div></div>
 <div class="ttc" id="averification_8h_html_a74d72af5d5362d12f7536ac6dcf21f38"><div class="ttname"><a href="verification_8h.html#a74d72af5d5362d12f7536ac6dcf21f38">xmss_verification_init</a></div><div class="ttdeci">XmssError xmss_verification_init(XmssVerificationContext *context, const XmssPublicKey *public_key, const XmssSignature *signature, size_t signature_length)</div><div class="ttdoc">Initialize a context for signature verification.</div></div>
-<div class="ttc" id="averification_8h_html_a98b217de5429db4ef2dd3b5c3af77fa6"><div class="ttname"><a href="verification_8h.html#a98b217de5429db4ef2dd3b5c3af77fa6">xmss_verification_check</a></div><div class="ttdeci">XmssError xmss_verification_check(XmssVerificationContext *context, const XmssPublicKey *public_key)</div><div class="ttdoc">Perform a single validation of the message signature.</div></div>
 </div><!-- fragment --><h2><a class="anchor" id="autotoc_md7"></a>
 Example: Verification with resilience</h2>
 <p>Utilizing the resilience against bit errors and instruction skipping requires using the verification API in a way that is itself also resilient against those fault injections. Additionally, the data pointer verification of the <code>xmss_verification_update</code> function needs to be utilized to detect pointer manipulation.</p>
@@ -224,7 +224,7 @@ Verification of small amounts of data</h3>
 <div class="line">        <span class="comment">// Pointer manipulation detected</span></div>
 <div class="line">        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line">    }</div>
-<div class="line">    <span class="keywordflow">if</span> (<a class="code" href="verification_8h.html#a98b217de5429db4ef2dd3b5c3af77fa6">xmss_verification_check</a>(&amp;context, public_key) != <a class="code" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969">XMSS_OKAY</a>)</div>
+<div class="line">    <span class="keywordflow">if</span> (<a class="code" href="verification_8h.html#a17cc0cae8c8c2c56415f4fe4fa9f9124">xmss_verification_check</a>(&amp;context, public_key, data_length) != <a class="code" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969">XMSS_OKAY</a>)</div>
 <div class="line">    {</div>
 <div class="line">        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line">    }</div>
@@ -305,14 +305,14 @@ Verification of larger amounts of data</h3>
 <div class="line">        <span class="keywordflow">return</span> <a class="code" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8acc1d8bf6169dcf45863f0373c6e97a91">XMSS_ERR_FAULT_DETECTED</a>;</div>
 <div class="line">    }</div>
 <div class="line"> </div>
-<div class="line">    result = <a class="code" href="verification_8h.html#a98b217de5429db4ef2dd3b5c3af77fa6">xmss_verification_check</a>(&amp;context, public_key);</div>
+<div class="line">    result = <a class="code" href="verification_8h.html#a17cc0cae8c8c2c56415f4fe4fa9f9124">xmss_verification_check</a>(&amp;context, public_key, data_length);</div>
 <div class="line">    <span class="keywordflow">if</span> (result != <a class="code" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969">XMSS_OKAY</a>)</div>
 <div class="line">    {</div>
 <div class="line">        <span class="keywordflow">return</span> result;</div>
 <div class="line">    }</div>
 <div class="line">    result = <a class="code" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a83e564a72aeb1c27798572ead21bbbeb">XMSS_UNINITIALIZED</a>;</div>
 <div class="line"> </div>
-<div class="line">    result = <a class="code" href="verification_8h.html#a98b217de5429db4ef2dd3b5c3af77fa6">xmss_verification_check</a>(&amp;context, public_key);</div>
+<div class="line">    result = <a class="code" href="verification_8h.html#a17cc0cae8c8c2c56415f4fe4fa9f9124">xmss_verification_check</a>(&amp;context, public_key, data_length);</div>
 <div class="line">    <span class="keywordflow">if</span> (result != <a class="code" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969">XMSS_OKAY</a>)</div>
 <div class="line">    {</div>
 <div class="line">        <span class="keywordflow">return</span> result;</div>
@@ -353,6 +353,7 @@ Example: Verification with streaming</h2>
 <div class="line">    <a class="code" href="unionXmssVerificationContext.html">XmssVerificationContext</a> context = { 0 };</div>
 <div class="line">    uint8_t buffer[1024] = { 0 };</div>
 <div class="line">    FILE *fp = NULL;</div>
+<div class="line">    <span class="keywordtype">size_t</span> message_size = 0;</div>
 <div class="line">    <span class="keywordflow">if</span> (<a class="code" href="verification_8h.html#a74d72af5d5362d12f7536ac6dcf21f38">xmss_verification_init</a>(&amp;context, public_key, signature, signature_length) != <a class="code" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969">XMSS_OKAY</a>)</div>
 <div class="line">    {</div>
 <div class="line">        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
@@ -371,11 +372,14 @@ Example: Verification with streaming</h2>
 <div class="line">        {</div>
 <div class="line">            <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line">        }</div>
+<div class="line">        message_size += bytes_read;</div>
 <div class="line">    } <span class="keywordflow">while</span>(!feof(fp));</div>
+<div class="line"> </div>
+<div class="line"> </div>
 <div class="line">    <span class="keywordflow">if</span> (fclose(fp) != 0) {</div>
 <div class="line">        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line">    }</div>
-<div class="line">    <span class="keywordflow">if</span> (<a class="code" href="verification_8h.html#a98b217de5429db4ef2dd3b5c3af77fa6">xmss_verification_check</a>(&amp;context, public_key) != <a class="code" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969">XMSS_OKAY</a>)</div>
+<div class="line">    <span class="keywordflow">if</span> (<a class="code" href="verification_8h.html#a17cc0cae8c8c2c56415f4fe4fa9f9124">xmss_verification_check</a>(&amp;context, public_key, message_size) != <a class="code" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969">XMSS_OKAY</a>)</div>
 <div class="line">    {</div>
 <div class="line">        <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line">    }</div>
@@ -393,6 +397,7 @@ Example: Complex verification with resilience and streaming</h2>
 <div class="line">    <span class="comment">// 1088 is the lowest common multiple of the block sizes of both supported hash functions.</span></div>
 <div class="line">    uint8_t buffer[1088] = { 0 };</div>
 <div class="line">    FILE *fp = NULL;</div>
+<div class="line">    <span class="keywordtype">size_t</span> message_size = 0;</div>
 <div class="line"> </div>
 <div class="line">    result = <a class="code" href="verification_8h.html#a74d72af5d5362d12f7536ac6dcf21f38">xmss_verification_init</a>(&amp;context, public_key, signature, signature_length);</div>
 <div class="line">    <span class="keywordflow">if</span> (result != <a class="code" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969">XMSS_OKAY</a>)</div>
@@ -432,19 +437,20 @@ Example: Complex verification with resilience and streaming</h2>
 <div class="line">            <span class="comment">// Pointer manipulation detected</span></div>
 <div class="line">            <span class="keywordflow">return</span> <a class="code" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8acc1d8bf6169dcf45863f0373c6e97a91">XMSS_ERR_FAULT_DETECTED</a>;</div>
 <div class="line">        }</div>
+<div class="line">        message_size += bytes_read;</div>
 <div class="line">    } <span class="keywordflow">while</span>(!feof(fp));</div>
 <div class="line">    <span class="keywordflow">if</span> (fclose(fp) != 0) {</div>
 <div class="line">        <span class="keywordflow">return</span> <a class="code" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a0bdb53e06d8d07be68a7c9eb881e1f3d">XMSS_ERR_INVALID_SIGNATURE</a>;</div>
 <div class="line">    }</div>
 <div class="line"> </div>
-<div class="line">    result = <a class="code" href="verification_8h.html#a98b217de5429db4ef2dd3b5c3af77fa6">xmss_verification_check</a>(&amp;context, public_key);</div>
+<div class="line">    result = <a class="code" href="verification_8h.html#a17cc0cae8c8c2c56415f4fe4fa9f9124">xmss_verification_check</a>(&amp;context, public_key, message_size);</div>
 <div class="line">    <span class="keywordflow">if</span> (result != <a class="code" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969">XMSS_OKAY</a>)</div>
 <div class="line">    {</div>
 <div class="line">        <span class="keywordflow">return</span> result;</div>
 <div class="line">    }</div>
 <div class="line">    result = <a class="code" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a83e564a72aeb1c27798572ead21bbbeb">XMSS_UNINITIALIZED</a>;</div>
 <div class="line"> </div>
-<div class="line">    result = <a class="code" href="verification_8h.html#a98b217de5429db4ef2dd3b5c3af77fa6">xmss_verification_check</a>(&amp;context, public_key);</div>
+<div class="line">    result = <a class="code" href="verification_8h.html#a17cc0cae8c8c2c56415f4fe4fa9f9124">xmss_verification_check</a>(&amp;context, public_key, message_size);</div>
 <div class="line">    <span class="keywordflow">if</span> (result != <a class="code" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969">XMSS_OKAY</a>)</div>
 <div class="line">    {</div>
 <div class="line">        <span class="keywordflow">return</span> result;</div>

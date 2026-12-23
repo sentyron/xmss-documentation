@@ -62,7 +62,7 @@
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr style="height: 56px;">
-  <td id="projectlogo"><img alt="Logo" src="FOX-CRYPTO.png"/></td>
+  <td id="projectlogo"><img alt="Logo" src="sentyron-light.svg"/></td>
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">XMSS Library
    </div>
@@ -132,16 +132,14 @@ $(document).ready(function(){initNavTree('generic__digest_8h.html',''); initResi
 <a href="#details">More...</a></p>
 <div class="textblock"><code>#include &lt;stddef.h&gt;</code><br />
 <code>#include &lt;stdint.h&gt;</code><br />
-<code>#include &quot;<a class="el" href="types_8h_source.html">types.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="types_8h.html">types.h</a>&quot;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for generic_digest.h:</div>
 <div class="dyncontent">
 <div class="center"><iframe scrolling="no" frameborder="0" src="generic__digest_8h__incl.svg" width="288" height="262"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe>
 </div>
 </div>
-</div>
-<p><a href="generic__digest_8h_source.html">Go to the source code of this file.</a></p>
-<table class="memberdecls">
+</div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="define-members"></a>
 Macros</h2></td></tr>
 <tr class="memitem:ad075dba6720c14a2da0da99ebe1a6217"><td class="memItemLeft" align="right" valign="top"><a id="ad075dba6720c14a2da0da99ebe1a6217"></a>
@@ -151,15 +149,15 @@ Macros</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="typedef-members"></a>
 Typedefs</h2></td></tr>
-<tr class="memitem:acd45e49e41f0f0776f668656d8d0b477"><td class="memItemLeft" align="right" valign="top">typedef void *(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="generic__digest_8h.html#acd45e49e41f0f0776f668656d8d0b477">XmssGenericDigestInit</a>) (void)</td></tr>
-<tr class="memdesc:acd45e49e41f0f0776f668656d8d0b477"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generic digest initialization function. Returns a context for use by the update and finalize functions. The supplier of the generic digest override has full control over the context; the returned context is treated as opaque by the XMSS library.  <a href="generic__digest_8h.html#acd45e49e41f0f0776f668656d8d0b477">More...</a><br /></td></tr>
-<tr class="separator:acd45e49e41f0f0776f668656d8d0b477"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8dda490fe943bf272daa67e0843f8146"><td class="memItemLeft" align="right" valign="top">typedef void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="generic__digest_8h.html#a8dda490fe943bf272daa67e0843f8146">XmssGenericDigestUpdate</a>) (void *context, const uint8_t *data, size_t data_length)</td></tr>
-<tr class="memdesc:a8dda490fe943bf272daa67e0843f8146"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generic digest update function. Updates the internal hash state for a single digest calculation with the additional data supplied.  <a href="generic__digest_8h.html#a8dda490fe943bf272daa67e0843f8146">More...</a><br /></td></tr>
-<tr class="separator:a8dda490fe943bf272daa67e0843f8146"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:add2e437e8e105180243e77cd1a807a78"><td class="memItemLeft" align="right" valign="top">typedef void(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="generic__digest_8h.html#add2e437e8e105180243e77cd1a807a78">XmssGenericDigestFinalize</a>) (void *context, <a class="el" href="structXmssValue256.html">XmssValue256</a> *digest)</td></tr>
-<tr class="memdesc:add2e437e8e105180243e77cd1a807a78"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generic digest finalize function. Outputs the digest and disposes the context.  <a href="generic__digest_8h.html#add2e437e8e105180243e77cd1a807a78">More...</a><br /></td></tr>
-<tr class="separator:add2e437e8e105180243e77cd1a807a78"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a56fd5eb37d7f41ce80121d1895de47aa"><td class="memItemLeft" align="right" valign="top">typedef <a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="generic__digest_8h.html#a56fd5eb37d7f41ce80121d1895de47aa">XmssGenericDigestInit</a>) (void **context)</td></tr>
+<tr class="memdesc:a56fd5eb37d7f41ce80121d1895de47aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generic digest initialization function. Outputs a context for use by the update and finalize functions. The supplier of the generic digest override has full control over the context; the returned context is treated as opaque by the XMSS library.  <a href="generic__digest_8h.html#a56fd5eb37d7f41ce80121d1895de47aa">More...</a><br /></td></tr>
+<tr class="separator:a56fd5eb37d7f41ce80121d1895de47aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0d7e3e6e04a14fe2da8538e60a4ff356"><td class="memItemLeft" align="right" valign="top">typedef <a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="generic__digest_8h.html#a0d7e3e6e04a14fe2da8538e60a4ff356">XmssGenericDigestUpdate</a>) (void *context, const uint8_t *data, size_t data_length, volatile size_t *bytes_processed)</td></tr>
+<tr class="memdesc:a0d7e3e6e04a14fe2da8538e60a4ff356"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generic digest update function. Updates the internal hash state for a single digest calculation with the additional data supplied.  <a href="generic__digest_8h.html#a0d7e3e6e04a14fe2da8538e60a4ff356">More...</a><br /></td></tr>
+<tr class="separator:a0d7e3e6e04a14fe2da8538e60a4ff356"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae642774f7ce7a1c2a1161d7473d15857"><td class="memItemLeft" align="right" valign="top">typedef <a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a>(*&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="generic__digest_8h.html#ae642774f7ce7a1c2a1161d7473d15857">XmssGenericDigestFinalize</a>) (void *context, <a class="el" href="structXmssValue256.html">XmssValue256</a> *digest)</td></tr>
+<tr class="memdesc:ae642774f7ce7a1c2a1161d7473d15857"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generic digest finalize function. Outputs the digest and disposes the context.  <a href="generic__digest_8h.html#ae642774f7ce7a1c2a1161d7473d15857">More...</a><br /></td></tr>
+<tr class="separator:ae642774f7ce7a1c2a1161d7473d15857"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Abstract typedefs for hash function overrides using the generic interface. </p>
@@ -167,9 +165,9 @@ Typedefs</h2></td></tr>
 <p>For each digest algorithm (SHA-256 and/or SHAKE256/256), the library allows to override its internal implementation. The main use case is hardware acceleration.</p>
 <p>If your platform is compatible with the internal format of the library, then it is preferred to use the internal interface rather than the generic interface specified here.</p>
 <p>When supplying an override using the generic interface, you will have to implement 3 functions (per algorithm, that you are overriding):</p><ul>
-<li><a class="el" href="generic__digest_8h.html#acd45e49e41f0f0776f668656d8d0b477" title="Generic digest initialization function. Returns a context for use by the update and finalize function...">XmssGenericDigestInit</a></li>
-<li><a class="el" href="generic__digest_8h.html#a8dda490fe943bf272daa67e0843f8146" title="Generic digest update function. Updates the internal hash state for a single digest calculation with ...">XmssGenericDigestUpdate</a></li>
-<li><a class="el" href="generic__digest_8h.html#add2e437e8e105180243e77cd1a807a78" title="Generic digest finalize function. Outputs the digest and disposes the context.">XmssGenericDigestFinalize</a></li>
+<li><a class="el" href="generic__digest_8h.html#a56fd5eb37d7f41ce80121d1895de47aa" title="Generic digest initialization function. Outputs a context for use by the update and finalize function...">XmssGenericDigestInit</a></li>
+<li><a class="el" href="generic__digest_8h.html#a0d7e3e6e04a14fe2da8538e60a4ff356" title="Generic digest update function. Updates the internal hash state for a single digest calculation with ...">XmssGenericDigestUpdate</a></li>
+<li><a class="el" href="generic__digest_8h.html#ae642774f7ce7a1c2a1161d7473d15857" title="Generic digest finalize function. Outputs the digest and disposes the context.">XmssGenericDigestFinalize</a></li>
 </ul>
 <p>The library guarantees that the functions are called in the following order:</p><ul>
 <li>exactly one call to the initialize function</li>
@@ -191,14 +189,14 @@ Typedefs</h2></td></tr>
 <div class="ttc" id="atypes_8h_html_a5c29fa42780309b65c50759b4c7b65f8"><div class="ttname"><a href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a></div><div class="ttdeci">XmssError</div><div class="ttdoc">The return codes for the functions in the XMSS library.</div><div class="ttdef"><b>Definition:</b> types.h:103</div></div>
 <div class="ttc" id="atypes_8h_html_a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969"><div class="ttname"><a href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969">XMSS_OKAY</a></div><div class="ttdeci">@ XMSS_OKAY</div><div class="ttdoc">Success.</div><div class="ttdef"><b>Definition:</b> types.h:114</div></div>
 </div><!-- fragment --> </div><h2 class="groupheader">Typedef Documentation</h2>
-<a id="add2e437e8e105180243e77cd1a807a78"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#add2e437e8e105180243e77cd1a807a78">&#9670;&nbsp;</a></span>XmssGenericDigestFinalize</h2>
+<a id="ae642774f7ce7a1c2a1161d7473d15857"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae642774f7ce7a1c2a1161d7473d15857">&#9670;&nbsp;</a></span>XmssGenericDigestFinalize</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">typedef void(* XmssGenericDigestFinalize) (void *context, <a class="el" href="structXmssValue256.html">XmssValue256</a> *digest)</td>
+          <td class="memname">typedef <a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a>(* XmssGenericDigestFinalize) (void *context, <a class="el" href="structXmssValue256.html">XmssValue256</a> *digest)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -207,39 +205,58 @@ Typedefs</h2></td></tr>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in]</td><td class="paramname">context</td><td>An opaque context, i.e., the result of the most recent call to the initialization function on this thread. </td></tr>
-    <tr><td class="paramdir">[out]</td><td class="paramname">digest</td><td>The output of the hash function. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">digest</td><td>The output of the hash function.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Return values</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969" title="Success.">XMSS_OKAY</a></td><td>on success. </td></tr>
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8acc1d8bf6169dcf45863f0373c6e97a91" title="A fault was detected.">XMSS_ERR_FAULT_DETECTED</a></td><td>if the implementation has detected a bit error. (The return value may be ignored in the signing functions which are not designed to resist fault injection attacks.) </td></tr>
   </table>
   </dd>
 </dl>
 
 </div>
 </div>
-<a id="acd45e49e41f0f0776f668656d8d0b477"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acd45e49e41f0f0776f668656d8d0b477">&#9670;&nbsp;</a></span>XmssGenericDigestInit</h2>
+<a id="a56fd5eb37d7f41ce80121d1895de47aa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a56fd5eb37d7f41ce80121d1895de47aa">&#9670;&nbsp;</a></span>XmssGenericDigestInit</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">typedef void*(* XmssGenericDigestInit) (void)</td>
+          <td class="memname">typedef <a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a>(* XmssGenericDigestInit) (void **context)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Generic digest initialization function. Returns a context for use by the update and finalize functions. The supplier of the generic digest override has full control over the context; the returned context is treated as opaque by the XMSS library. </p>
+<p>Generic digest initialization function. Outputs a context for use by the update and finalize functions. The supplier of the generic digest override has full control over the context; the returned context is treated as opaque by the XMSS library. </p>
 <p>The library will eventually call the finalize function exactly once for this context.</p>
-<dl class="section return"><dt>Returns</dt><dd>An opaque context (may be NULL) for a single digest calculation. </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[out]</td><td class="paramname">context</td><td>Opaque pointer to an ininitalized hash context.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Return values</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969" title="Success.">XMSS_OKAY</a></td><td>on success. </td></tr>
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8acc1d8bf6169dcf45863f0373c6e97a91" title="A fault was detected.">XMSS_ERR_FAULT_DETECTED</a></td><td>if the implementation has detected a bit error. (The return value may be ignored in the signing functions which are not designed to resist fault injection attacks.) </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
-<a id="a8dda490fe943bf272daa67e0843f8146"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8dda490fe943bf272daa67e0843f8146">&#9670;&nbsp;</a></span>XmssGenericDigestUpdate</h2>
+<a id="a0d7e3e6e04a14fe2da8538e60a4ff356"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0d7e3e6e04a14fe2da8538e60a4ff356">&#9670;&nbsp;</a></span>XmssGenericDigestUpdate</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">typedef void(* XmssGenericDigestUpdate) (void *context, const uint8_t *data, size_t data_length)</td>
+          <td class="memname">typedef <a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a>(* XmssGenericDigestUpdate) (void *context, const uint8_t *data, size_t data_length, volatile size_t *bytes_processed)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -250,6 +267,14 @@ Typedefs</h2></td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">context</td><td>An opaque context, i.e., the result of the most recent call to the initialization function on this thread. </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">data</td><td>The byte stream of additional data to be included in the message; may be NULL if and only if <code>data_length</code> is zero. </td></tr>
     <tr><td class="paramdir">[in]</td><td class="paramname">data_length</td><td>The number of bytes pointed to by <code>data</code>. </td></tr>
+    <tr><td class="paramdir">[out]</td><td class="paramname">bytes_processed</td><td>Optional pointer where the number of bytes processed will be written.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Return values</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969" title="Success.">XMSS_OKAY</a></td><td>on success. </td></tr>
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8acc1d8bf6169dcf45863f0373c6e97a91" title="A fault was detected.">XMSS_ERR_FAULT_DETECTED</a></td><td>if the implementation has detected a bit error. (The return value may be ignored in the signing functions which are not designed to resist fault injection attacks.) </td></tr>
   </table>
   </dd>
 </dl>

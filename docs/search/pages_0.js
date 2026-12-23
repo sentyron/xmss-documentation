@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['embedded_20targets_357',['Embedded targets',['../embedded-targets.html',1,'']]]
+  ['choosing_20the_20tree_20height_374',['Choosing the tree height',['../tree-height.html',1,'']]]
 ];

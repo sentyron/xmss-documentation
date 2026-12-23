@@ -5,3 +5,11 @@
 .katex {
     font-size: 1em;
 }
+
+html.light-mode #projectlogo img {
+    content: url("sentyron-light.svg");
+}
+
+html.dark-mode #projectlogo img {
+    content: url("sentyron-dark.svg");
+}

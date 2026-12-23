@@ -6,7 +6,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=9"/>
 <meta name="generator" content="Doxygen 1.9.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>XMSS Library: Member List</title>
+<title>XMSS Library: Choosing the tree height</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -62,7 +62,7 @@
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr style="height: 56px;">
-  <td id="projectlogo"><img alt="Logo" src="FOX-CRYPTO.png"/></td>
+  <td id="projectlogo"><img alt="Logo" src="sentyron-light.svg"/></td>
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">XMSS Library
    </div>
@@ -101,7 +101,7 @@ $(function() {
 </div>
 <script type="text/javascript">
 /* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
-$(document).ready(function(){initNavTree('structXmssPublicKey.html',''); initResizable(); });
+$(document).ready(function(){initNavTree('tree-height.html',''); initResizable(); });
 /* @license-end */
 </script>
 <div id="doc-content">
@@ -119,18 +119,49 @@ $(document).ready(function(){initNavTree('structXmssPublicKey.html',''); initRes
 </iframe>
 </div>
 
-<div class="header">
+<div class="PageDoc"><div class="header">
   <div class="headertitle">
-<div class="title">XmssPublicKey Member List</div>  </div>
+<div class="title">Choosing the tree height </div>  </div>
 </div><!--header-->
 <div class="contents">
-
-<p>This is the complete list of members for <a class="el" href="structXmssPublicKey.html">XmssPublicKey</a>, including all inherited members.</p>
-<table class="directory">
-  <tr class="even"><td class="entry"><a class="el" href="structXmssPublicKey.html#a55de9cd64233907d2d4eb0125859605a">root</a></td><td class="entry"><a class="el" href="structXmssPublicKey.html">XmssPublicKey</a></td><td class="entry"></td></tr>
-  <tr><td class="entry"><a class="el" href="structXmssPublicKey.html#a0fe28036373323bdde96d4ab9363afb9">scheme_identifier</a></td><td class="entry"><a class="el" href="structXmssPublicKey.html">XmssPublicKey</a></td><td class="entry"></td></tr>
-  <tr class="even"><td class="entry"><a class="el" href="structXmssPublicKey.html#adc269b2276f9b69c85f8cdacf3a51bc2">seed</a></td><td class="entry"><a class="el" href="structXmssPublicKey.html">XmssPublicKey</a></td><td class="entry"></td></tr>
-</table></div><!-- contents -->
+<div class="toc"><h3>Table of Contents</h3>
+<ul><li class="level1"><a href="#autotoc_md29">Number of signatures</a><ul><li class="level2"><a href="#autotoc_md30">Determining the number of signatures required</a></li>
+<li class="level2"><a href="#autotoc_md31">Selecting the tree height</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="textblock"><p><a class="anchor" id="md__home_gitlab_runner_builds_Ybiz_PBnx_0_crypto_xmss_documentation_build_docs_0070_tree_height"></a></p>
+<p>When integrating XMSS in your solution, a tree height must be chosen. This document provides guidance on selecting an appropriate tree height. The maximum number of signatures that can be created for a key with tree height H is $2^H$. After this number of signatures has been created, you will need to create a new XMSS key to be able to create more signatures. Naturally, that also means the verifier needs to verify the new signatures against the new public key.</p>
+<p>The following table shows the impact of tree height on signature size (for any parametrization with 256-bit hashes) and the maximum number of signatures:</p>
+<table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">Tree height   </th><th class="markdownTableHeadNone">Signature size   </th><th class="markdownTableHeadNone">maximum number of signatures    </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">10   </td><td class="markdownTableBodyNone">2500   </td><td class="markdownTableBodyNone">1024    </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">16   </td><td class="markdownTableBodyNone">2692   </td><td class="markdownTableBodyNone">65536    </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">20   </td><td class="markdownTableBodyNone">2820   </td><td class="markdownTableBodyNone">1048576   </td></tr>
+</table>
+<p>As the table shows, the signature size scales linearly with the tree height. Note that the impact of the tree height on verification performance is small, as verifying the authentication path is very little work compared to the WOTS+ signature verification and the message digest. The computational cost of generating a public key for a new signing key scales linearly with the number of signatures. By caching (part of) the tree, the increase in computational cost of generating a signature can be offset at the cost of increased storage footprint.</p>
+<h1><a class="anchor" id="autotoc_md29"></a>
+Number of signatures</h1>
+<h2><a class="anchor" id="autotoc_md30"></a>
+Determining the number of signatures required</h2>
+<p>When deciding how many signatures will be required from a single key, be advised to also account for redundancy for back-up partitioning, and multiply the required number by a factor depending on the amount of assurance required and the back-up scheme. A factor of 4 is a good rule of thumb, this will allow for:</p>
+<ul>
+<li>3 back-up partitions of equal size, or</li>
+<li>1 back-up partition of sufficient size to be partitioned again in case of loss of one of the two partitions.</li>
+</ul>
+<h2><a class="anchor" id="autotoc_md31"></a>
+Selecting the tree height</h2>
+<p>If significantly more than a million signatures are required, this library may not be a good fit for your solution, as the largest supported tree height is 20 and this library does not support XMSS^MT.</p>
+<p>If performance and signature size are of no concern, use the maximum tree height of 20, as advised in RFC 8391 section 5.3.1 Parameter Guide.</p>
+<p>If verification performance and small signature size is desired and the maximum number of required signatures is in range (1024, 65536], a tree height of 16 can be used.</p>
+<p>If performance or signature size are of critical importance a tree height of 10 is sufficient for at most 1024 signatures. </p>
+</div></div><!-- contents -->
+</div><!-- PageDoc -->
 </div><!-- doc-content -->
 <!-- HTML footer for doxygen 1.9.1-->
 <!-- start footer part -->

@@ -3,6 +3,7 @@ var files_dup =
     [ "xmss_config.h", "xmss__config_8h.html", "xmss__config_8h" ],
     [ "compat.h", "compat_8h.html", "compat_8h" ],
     [ "errors.h", "errors_8h.html", "errors_8h" ],
+    [ "freestanding.h", "freestanding_8h.html", "freestanding_8h" ],
     [ "generic_digest.h", "generic__digest_8h.html", "generic__digest_8h" ],
     [ "opaque_structures.h", "opaque__structures_8h.html", "opaque__structures_8h" ],
     [ "override_sha256_generic.h", "override__sha256__generic_8h.html", "override__sha256__generic_8h" ],

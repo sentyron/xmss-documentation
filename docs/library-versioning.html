@@ -62,7 +62,7 @@
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr style="height: 56px;">
-  <td id="projectlogo"><img alt="Logo" src="FOX-CRYPTO.png"/></td>
+  <td id="projectlogo"><img alt="Logo" src="sentyron-light.svg"/></td>
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">XMSS Library
    </div>
@@ -125,33 +125,33 @@ $(document).ready(function(){initNavTree('library-versioning.html',''); initResi
 </div><!--header-->
 <div class="contents">
 <div class="toc"><h3>Table of Contents</h3>
-<ul><li class="level1"><a href="#autotoc_md47">Version numbering</a></li>
-<li class="level1"><a href="#autotoc_md48">Static or dynamic</a></li>
-<li class="level1"><a href="#autotoc_md49">Checking the library version</a><ul><li class="level2"><a href="#autotoc_md50">Compile-time</a></li>
-<li class="level2"><a href="#autotoc_md51">Runtime</a></li>
+<ul><li class="level1"><a href="#autotoc_md50">Version numbering</a></li>
+<li class="level1"><a href="#autotoc_md51">Static or dynamic</a></li>
+<li class="level1"><a href="#autotoc_md52">Checking the library version</a><ul><li class="level2"><a href="#autotoc_md53">Compile-time</a></li>
+<li class="level2"><a href="#autotoc_md54">Runtime</a></li>
 </ul>
 </li>
 </ul>
 </div>
-<div class="textblock"><p><a class="anchor" id="md__home_gitlab_runner_builds_Ybiz_PBn_0_crypto_xmss_documentation_build_docs_0130_library_versioning"></a></p>
+<div class="textblock"><p><a class="anchor" id="md__home_gitlab_runner_builds_Ybiz_PBnx_0_crypto_xmss_documentation_build_docs_0130_library_versioning"></a></p>
 <p>This document provides guidelines for verifying the XMSS library version.</p>
-<dl class="section warning"><dt>Warning</dt><dd>Library version 1.0.0 is no longer supported. Please update your application to using a newer version.</dd></dl>
-<h1><a class="anchor" id="autotoc_md47"></a>
+<dl class="section warning"><dt>Warning</dt><dd>Library versions <em>before</em> 3.0.0 are no longer supported. Please update your application to using a newer version.</dd></dl>
+<h1><a class="anchor" id="autotoc_md50"></a>
 Version numbering</h1>
 <p>The library uses semantic versioning, see <a href="https://semver.org/spec/v2.0.0.html">SemVer 2.0</a>.</p>
-<h1><a class="anchor" id="autotoc_md48"></a>
+<h1><a class="anchor" id="autotoc_md51"></a>
 Static or dynamic</h1>
 <p>The library supports both static (default) and dynamic builds.</p>
 <p>For native applications, a static build is preferred. For wrappers to languages other than C, for example, a dynamic build can be used.</p>
 <p>To build a dynamic library, configure the library as follows:</p>
 <div class="fragment"><div class="line">cmake -DBUILD_SHARED_LIBS=ON .</div>
-</div><!-- fragment --><h1><a class="anchor" id="autotoc_md49"></a>
+</div><!-- fragment --><h1><a class="anchor" id="autotoc_md52"></a>
 Checking the library version</h1>
-<h2><a class="anchor" id="autotoc_md50"></a>
+<h2><a class="anchor" id="autotoc_md53"></a>
 Compile-time</h2>
 <p>The library headers contains some <code>static inline</code> code, so it is important that the expected version is used instead of an outdated version that just happens to expose the same public API. Your application code should verify that it is being compiled using the expected version of the library headers.</p>
 <p>See <a class="el" href="version_8h.html#a1a5f3b2dbbf31bf758616df25b989390" title="The amalgamated semantic version (SemVer 2.0) of the library headers.">XMSS_LIBRARY_VERSION</a> for examples on how to perform a compile-time version check.</p>
-<h2><a class="anchor" id="autotoc_md51"></a>
+<h2><a class="anchor" id="autotoc_md54"></a>
 Runtime</h2>
 <p>Your application binary should verify that it was linked against the expected version of the library binary. This is especially important when using a dynamically linked library.</p>
 <p>See <a class="el" href="version_8h.html#a7f615b41bf92e3a4279541ac297a0137" title="Retrieve, at application runtime, the amalgamated semantic version (SemVer 2.0) of the library at bui...">xmss_library_get_version()</a> for examples on how to perform a runtime version check. </p>

@@ -6,7 +6,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=9"/>
 <meta name="generator" content="Doxygen 1.9.1"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>XMSS Library: File Members</title>
+<title>XMSS Library: Globals</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -62,7 +62,7 @@
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr style="height: 56px;">
-  <td id="projectlogo"><img alt="Logo" src="FOX-CRYPTO.png"/></td>
+  <td id="projectlogo"><img alt="Logo" src="sentyron-light.svg"/></td>
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">XMSS Library
    </div>
@@ -120,7 +120,7 @@ $(document).ready(function(){initNavTree('globals.html',''); initResizable(); })
 </div>
 
 <div class="contents">
-<div class="textblock">Here is a list of all documented file members with links to the documentation:</div>
+<div class="textblock">Here is a list of all documented functions, variables, defines, enums, and typedefs with links to the documentation:</div>
 
 <h3><a id="index_x"></a>- x -</h3><ul>
 <li>XMSS_CACHE_ENTRY_COUNT
@@ -252,6 +252,9 @@ $(document).ready(function(){initNavTree('globals.html',''); initResizable(); })
 <li>xmss_export_public_key()
 : <a class="el" href="signing_8h.html#af78053ba4ea594e01a2280b370991a2c">signing.h</a>
 </li>
+<li>xmss_export_public_key_from_stored_keys()
+: <a class="el" href="signing_8h.html#a863f25a1de0933d18e4b7a7788ffe5bd">signing.h</a>
+</li>
 <li>xmss_finish_calculate_public_key()
 : <a class="el" href="signing_8h.html#aca0507dfa8d9b4a875ae982f7f53c283">signing.h</a>
 </li>
@@ -264,6 +267,9 @@ $(document).ready(function(){initNavTree('globals.html',''); initResizable(); })
 <li>xmss_free_signing_context()
 : <a class="el" href="opaque__structures_8h.html#a0cf58fb33d8943a5da86152b03656106">opaque_structures.h</a>
 </li>
+<li>XMSS_FREESTANDING_H_INCLUDED
+: <a class="el" href="freestanding_8h.html#abb4e18ea6a082499e23d8e4651f957b4">freestanding.h</a>
+</li>
 <li>xmss_generate_private_key()
 : <a class="el" href="signing_8h.html#a7ca94f25a7db0c94b0c284989c094071">signing.h</a>
 </li>
@@ -275,6 +281,15 @@ $(document).ready(function(){initNavTree('globals.html',''); initResizable(); })
 </li>
 <li>xmss_get_caching_in_public_key()
 : <a class="el" href="signing_8h.html#a753ccd064d7230dcc3d40a77e860954e">signing.h</a>
+</li>
+<li>xmss_get_parameter_set_in_exported_public_key()
+: <a class="el" href="signing_8h.html#af73f313035fea6e949e6007a44a80546">signing.h</a>
+</li>
+<li>xmss_get_parameter_set_in_private_key_stateless()
+: <a class="el" href="signing_8h.html#a7705650aa6277d983e62835fd2e89ea5">signing.h</a>
+</li>
+<li>xmss_get_parameter_set_in_public_key()
+: <a class="el" href="signing_8h.html#afb15f0d7e3b8afc0734e58b7f11f0b68">signing.h</a>
 </li>
 <li>xmss_get_signature_count()
 : <a class="el" href="signing_8h.html#ac04483f1dd42b56a0f72ab701311d8fe">signing.h</a>
@@ -292,13 +307,16 @@ $(document).ready(function(){initNavTree('globals.html',''); initResizable(); })
 : <a class="el" href="opaque__structures_8h.html#a46066c28d0c02154271c3da082789807">opaque_structures.h</a>
 </li>
 <li>xmss_keccak_p_1600_24()
-: <a class="el" href="override__shake256__256__internal_8h.html#a5aa2e17c2a4c100e8f4d9b15217ea1e5">override_shake256_256_internal.h</a>
+: <a class="el" href="override__shake256__256__internal_8h.html#a4201cd31853631cf7f538677b480c967">override_shake256_256_internal.h</a>
 </li>
 <li>XMSS_KEY_CONTEXT_SIZE
 : <a class="el" href="opaque__structures_8h.html#a3eda323dd4d18fd5e157fc6290be8480">opaque_structures.h</a>
 </li>
 <li>XMSS_KEY_GENERATION_CONTEXT_SIZE
 : <a class="el" href="opaque__structures_8h.html#aa15f7f71906c074ca12d556bb72fdf48">opaque_structures.h</a>
+</li>
+<li>xmss_leaf_index_of_signature()
+: <a class="el" href="verification_8h.html#a55ac8a3c1dd052eb21080ded6a4003f1">verification.h</a>
 </li>
 <li>xmss_library_get_version()
 : <a class="el" href="version_8h.html#a7f615b41bf92e3a4279541ac297a0137">version.h</a>
@@ -400,25 +418,25 @@ $(document).ready(function(){initNavTree('globals.html',''); initResizable(); })
 : <a class="el" href="signing_8h.html#af8b5c1a46bf0bdf2776ac870274a7090">signing.h</a>
 </li>
 <li>xmss_sha256_finalize()
-: <a class="el" href="override__sha256__generic_8h.html#a8ca8b7eeecd6bd342912b6ca53276357">override_sha256_generic.h</a>
+: <a class="el" href="override__sha256__generic_8h.html#a6ced5eded43f9b79f1a6e1c78ccab917">override_sha256_generic.h</a>
 </li>
 <li>xmss_sha256_init()
-: <a class="el" href="override__sha256__generic_8h.html#a17b737199357f0a5a093a2ec3c1768a6">override_sha256_generic.h</a>
+: <a class="el" href="override__sha256__generic_8h.html#a2905941e753b888c50be60eebc16eb9f">override_sha256_generic.h</a>
 </li>
 <li>xmss_sha256_process_block()
-: <a class="el" href="override__sha256__internal_8h.html#a936810ed42f65439a14735cf7e04bda3">override_sha256_internal.h</a>
+: <a class="el" href="override__sha256__internal_8h.html#a54ef11559ceab5a869168b3b9cfe8a08">override_sha256_internal.h</a>
 </li>
 <li>xmss_sha256_update()
-: <a class="el" href="override__sha256__generic_8h.html#aef3d68296ff2235e387fd0620264c227">override_sha256_generic.h</a>
+: <a class="el" href="override__sha256__generic_8h.html#adea633dab53d380bcb2b8d8f06d4bc62">override_sha256_generic.h</a>
 </li>
 <li>xmss_shake256_256_finalize()
-: <a class="el" href="override__shake256__256__generic_8h.html#a75213fade96ac223d21923a93e34e095">override_shake256_256_generic.h</a>
+: <a class="el" href="override__shake256__256__generic_8h.html#a676e5ae7f0b544c003aa7275bf810d99">override_shake256_256_generic.h</a>
 </li>
 <li>xmss_shake256_256_init()
-: <a class="el" href="override__shake256__256__generic_8h.html#aed1b9b1b7c27734cb4c092b49ef5f31e">override_shake256_256_generic.h</a>
+: <a class="el" href="override__shake256__256__generic_8h.html#aeb178135508a17b1ab65857fe631dcf3">override_shake256_256_generic.h</a>
 </li>
 <li>xmss_shake256_256_update()
-: <a class="el" href="override__shake256__256__generic_8h.html#a8b50c97550145cf32343d6d27c45e02d">override_shake256_256_generic.h</a>
+: <a class="el" href="override__shake256__256__generic_8h.html#a52f7f8853fc979bddccae3328cc75b8f">override_shake256_256_generic.h</a>
 </li>
 <li>xmss_sign_message()
 : <a class="el" href="signing_8h.html#a24567ab632cdc8a51937832274872790">signing.h</a>
@@ -436,16 +454,19 @@ $(document).ready(function(){initNavTree('globals.html',''); initResizable(); })
 : <a class="el" href="signing_8h.html#acbd51fb5fea5476d37c00fee408e2b7d">signing.h</a>
 </li>
 <li>xmss_sponge_absorb()
-: <a class="el" href="override__shake256__256__internal_8h.html#a09a5edb819d4785e5812dd53db9e05fb">override_shake256_256_internal.h</a>
+: <a class="el" href="override__shake256__256__internal_8h.html#a51c3cf72918f628fc188adf7510bd084">override_shake256_256_internal.h</a>
 </li>
 <li>xmss_sponge_absorb_native()
-: <a class="el" href="override__shake256__256__internal_8h.html#af60c7a9396de682b73219bc81df5735a">override_shake256_256_internal.h</a>
+: <a class="el" href="override__shake256__256__internal_8h.html#a276182ae9f9f6b128c2c9ce4cbe6e2b3">override_shake256_256_internal.h</a>
 </li>
 <li>xmss_sponge_squeeze()
-: <a class="el" href="override__shake256__256__internal_8h.html#a345bc274b673d788b9b11596ad0cc1d8">override_shake256_256_internal.h</a>
+: <a class="el" href="override__shake256__256__internal_8h.html#abd296257afe3beea93b7e000034e8c9b">override_shake256_256_internal.h</a>
 </li>
 <li>xmss_sponge_squeeze_native()
-: <a class="el" href="override__shake256__256__internal_8h.html#a4ef5999ff18defd7ba85d77abaf9945d">override_shake256_256_internal.h</a>
+: <a class="el" href="override__shake256__256__internal_8h.html#a99032a143b86957ca8187a560904dc03">override_shake256_256_internal.h</a>
+</li>
+<li>xmss_stack_guard_entropy()
+: <a class="el" href="freestanding_8h.html#ae4a6c4811c211c7ba277885bb677b2fa">freestanding.h</a>
 </li>
 <li>XMSS_STATIC_ASSERT
 : <a class="el" href="compat_8h.html#ab7b0a273cdffb714d79fe2581f30f9a2">compat.h</a>
@@ -466,7 +487,7 @@ $(document).ready(function(){initNavTree('globals.html',''); initResizable(); })
 : <a class="el" href="types_8h.html#a1f8160f747eaed16aecdfd76c9bb3c9d">types.h</a>
 </li>
 <li>xmss_verification_check()
-: <a class="el" href="verification_8h.html#a98b217de5429db4ef2dd3b5c3af77fa6">verification.h</a>
+: <a class="el" href="verification_8h.html#a17cc0cae8c8c2c56415f4fe4fa9f9124">verification.h</a>
 </li>
 <li>XMSS_VERIFICATION_CONTEXT_SIZE
 : <a class="el" href="structures_8h.html#a8608256a6c877d565d42990fbea883e3">structures.h</a>
@@ -511,13 +532,13 @@ $(document).ready(function(){initNavTree('globals.html',''); initResizable(); })
 : <a class="el" href="types_8h.html#a50031a0fdc84760a9e99a09177b1cc3b">types.h</a>
 </li>
 <li>XmssGenericDigestFinalize
-: <a class="el" href="generic__digest_8h.html#add2e437e8e105180243e77cd1a807a78">generic_digest.h</a>
+: <a class="el" href="generic__digest_8h.html#ae642774f7ce7a1c2a1161d7473d15857">generic_digest.h</a>
 </li>
 <li>XmssGenericDigestInit
-: <a class="el" href="generic__digest_8h.html#acd45e49e41f0f0776f668656d8d0b477">generic_digest.h</a>
+: <a class="el" href="generic__digest_8h.html#a56fd5eb37d7f41ce80121d1895de47aa">generic_digest.h</a>
 </li>
 <li>XmssGenericDigestUpdate
-: <a class="el" href="generic__digest_8h.html#a8dda490fe943bf272daa67e0843f8146">generic_digest.h</a>
+: <a class="el" href="generic__digest_8h.html#a0d7e3e6e04a14fe2da8538e60a4ff356">generic_digest.h</a>
 </li>
 <li>XmssIndexObfuscationSetting
 : <a class="el" href="types_8h.html#adb4dd79f0a19cd8169d8c597591ac42c">types.h</a>

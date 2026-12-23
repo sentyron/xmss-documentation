@@ -1,4 +1,4 @@
-Copyright (C) 2023  Fox Crypto B.V.
+Copyright (C) 2023 Sentyron B.V. (formerly known as Fox Crypto B.V.)
 
 Attribution 4.0 International
 

@@ -62,7 +62,7 @@
 <table cellspacing="0" cellpadding="0">
  <tbody>
  <tr style="height: 56px;">
-  <td id="projectlogo"><img alt="Logo" src="FOX-CRYPTO.png"/></td>
+  <td id="projectlogo"><img alt="Logo" src="sentyron-light.svg"/></td>
   <td id="projectalign" style="padding-left: 0.5em;">
    <div id="projectname">XMSS Library
    </div>
@@ -130,17 +130,15 @@ $(document).ready(function(){initNavTree('signing_8h.html',''); initResizable();
 
 <p>Public API for the XMSS signing library.  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &quot;<a class="el" href="structures_8h_source.html">structures.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="types_8h_source.html">types.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="structures_8h.html">structures.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="types_8h.html">types.h</a>&quot;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for signing.h:</div>
 <div class="dyncontent">
 <div class="center"><iframe scrolling="no" frameborder="0" src="signing_8h__incl.svg" width="347" height="411"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe>
 </div>
 </div>
-</div>
-<p><a href="signing_8h_source.html">Go to the source code of this file.</a></p>
-<table class="memberdecls">
+</div><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="define-members"></a>
 Macros</h2></td></tr>
 <tr class="memitem:acbd51fb5fea5476d37c00fee408e2b7d"><td class="memItemLeft" align="right" valign="top"><a id="acbd51fb5fea5476d37c00fee408e2b7d"></a>
@@ -189,12 +187,18 @@ Functions</h2></td></tr>
 <tr class="memitem:a6c5fe4941f1e1f8f7e5d77877dd42917"><td class="memItemLeft" align="right" valign="top"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="signing_8h.html#a6c5fe4941f1e1f8f7e5d77877dd42917">xmss_verify_public_key</a> (const <a class="el" href="structXmssPublicKeyInternalBlob.html">XmssPublicKeyInternalBlob</a> *pub_key, const <a class="el" href="structXmssPrivateKeyStatelessBlob.html">XmssPrivateKeyStatelessBlob</a> *private_key, const <a class="el" href="opaque__structures_8h.html#ac2142060c066596fcb772046b57d3762">XmssKeyContext</a> *key_context)</td></tr>
 <tr class="memdesc:a6c5fe4941f1e1f8f7e5d77877dd42917"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verify the validity and integrity of a public key blob.  <a href="signing_8h.html#a6c5fe4941f1e1f8f7e5d77877dd42917">More...</a><br /></td></tr>
 <tr class="separator:a6c5fe4941f1e1f8f7e5d77877dd42917"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7705650aa6277d983e62835fd2e89ea5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="signing_8h.html#a7705650aa6277d983e62835fd2e89ea5">xmss_get_parameter_set_in_private_key_stateless</a> (<a class="el" href="types_8h.html#ae28a452b1a628877fd2fa9eb9502af68">XmssParameterSetOID</a> *parameter_set, const <a class="el" href="structXmssPrivateKeyStatelessBlob.html">XmssPrivateKeyStatelessBlob</a> *private_key)</td></tr>
+<tr class="memdesc:a7705650aa6277d983e62835fd2e89ea5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extract the XMSS parameter set for which a private key was generated.  <a href="signing_8h.html#a7705650aa6277d983e62835fd2e89ea5">More...</a><br /></td></tr>
+<tr class="separator:a7705650aa6277d983e62835fd2e89ea5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2997dfbd5100afe5c64155f57c5e2ec3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="signing_8h.html#a2997dfbd5100afe5c64155f57c5e2ec3">xmss_verify_private_key_stateless</a> (const <a class="el" href="structXmssPrivateKeyStatelessBlob.html">XmssPrivateKeyStatelessBlob</a> *private_key, const <a class="el" href="opaque__structures_8h.html#a6f9fe5dfbb1de622189cfce139efb767">XmssSigningContext</a> *context)</td></tr>
 <tr class="memdesc:a2997dfbd5100afe5c64155f57c5e2ec3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verify the validity and integrity of a stateless private key part.  <a href="signing_8h.html#a2997dfbd5100afe5c64155f57c5e2ec3">More...</a><br /></td></tr>
 <tr class="separator:a2997dfbd5100afe5c64155f57c5e2ec3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a179002c8c6eb15e09503e8781d664f0b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="signing_8h.html#a179002c8c6eb15e09503e8781d664f0b">xmss_verify_private_key_stateful</a> (const <a class="el" href="structXmssPrivateKeyStatefulBlob.html">XmssPrivateKeyStatefulBlob</a> *key_usage, const <a class="el" href="structXmssPrivateKeyStatelessBlob.html">XmssPrivateKeyStatelessBlob</a> *private_key, const <a class="el" href="opaque__structures_8h.html#ac2142060c066596fcb772046b57d3762">XmssKeyContext</a> *key_context, const <a class="el" href="opaque__structures_8h.html#a6f9fe5dfbb1de622189cfce139efb767">XmssSigningContext</a> *signing_context)</td></tr>
 <tr class="memdesc:a179002c8c6eb15e09503e8781d664f0b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verify the validity and integrity of a stateful private key partition part.  <a href="signing_8h.html#a179002c8c6eb15e09503e8781d664f0b">More...</a><br /></td></tr>
 <tr class="separator:a179002c8c6eb15e09503e8781d664f0b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afb15f0d7e3b8afc0734e58b7f11f0b68"><td class="memItemLeft" align="right" valign="top"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="signing_8h.html#afb15f0d7e3b8afc0734e58b7f11f0b68">xmss_get_parameter_set_in_public_key</a> (<a class="el" href="types_8h.html#ae28a452b1a628877fd2fa9eb9502af68">XmssParameterSetOID</a> *parameter_set, const <a class="el" href="structXmssPublicKeyInternalBlob.html">XmssPublicKeyInternalBlob</a> *pub_key)</td></tr>
+<tr class="memdesc:afb15f0d7e3b8afc0734e58b7f11f0b68"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extract the XMSS parameter set for which a public key was generated.  <a href="signing_8h.html#afb15f0d7e3b8afc0734e58b7f11f0b68">More...</a><br /></td></tr>
+<tr class="separator:afb15f0d7e3b8afc0734e58b7f11f0b68"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a753ccd064d7230dcc3d40a77e860954e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="signing_8h.html#a753ccd064d7230dcc3d40a77e860954e">xmss_get_caching_in_public_key</a> (<a class="el" href="types_8h.html#a956fe873140d1fe0acae33aba4f9e1a6">XmssCacheType</a> *cache_type, uint32_t *cache_level, const <a class="el" href="structXmssPublicKeyInternalBlob.html">XmssPublicKeyInternalBlob</a> *pub_key)</td></tr>
 <tr class="memdesc:a753ccd064d7230dcc3d40a77e860954e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extract the level of the cache that is stored in a public key blob.  <a href="signing_8h.html#a753ccd064d7230dcc3d40a77e860954e">More...</a><br /></td></tr>
 <tr class="separator:a753ccd064d7230dcc3d40a77e860954e"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -204,9 +208,16 @@ Functions</h2></td></tr>
 <tr class="memitem:af231c361f3a8af28a4665ac7aa115316"><td class="memItemLeft" align="right" valign="top"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="signing_8h.html#af231c361f3a8af28a4665ac7aa115316">xmss_verify_exported_public_key</a> (const <a class="el" href="structXmssPublicKey.html">XmssPublicKey</a> *exported_pub_key, const <a class="el" href="opaque__structures_8h.html#ac2142060c066596fcb772046b57d3762">XmssKeyContext</a> *key_context)</td></tr>
 <tr class="memdesc:af231c361f3a8af28a4665ac7aa115316"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verify the correctness of an exported public key.  <a href="signing_8h.html#af231c361f3a8af28a4665ac7aa115316">More...</a><br /></td></tr>
 <tr class="separator:af231c361f3a8af28a4665ac7aa115316"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a863f25a1de0933d18e4b7a7788ffe5bd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="signing_8h.html#a863f25a1de0933d18e4b7a7788ffe5bd">xmss_export_public_key_from_stored_keys</a> (<a class="el" href="structXmssPublicKey.html">XmssPublicKey</a> *exported_pub_key, const <a class="el" href="structXmssPrivateKeyStatelessBlob.html">XmssPrivateKeyStatelessBlob</a> *private_key, const <a class="el" href="structXmssPublicKeyInternalBlob.html">XmssPublicKeyInternalBlob</a> *pub_key)</td></tr>
+<tr class="memdesc:a863f25a1de0933d18e4b7a7788ffe5bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Derive an exported public key from a stored private key and public key.  <a href="signing_8h.html#a863f25a1de0933d18e4b7a7788ffe5bd">More...</a><br /></td></tr>
+<tr class="separator:a863f25a1de0933d18e4b7a7788ffe5bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af73f313035fea6e949e6007a44a80546"><td class="memItemLeft" align="right" valign="top"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="signing_8h.html#af73f313035fea6e949e6007a44a80546">xmss_get_parameter_set_in_exported_public_key</a> (<a class="el" href="types_8h.html#ae28a452b1a628877fd2fa9eb9502af68">XmssParameterSetOID</a> *parameter_set, const <a class="el" href="structXmssPublicKey.html">XmssPublicKey</a> *exported_pub_key)</td></tr>
+<tr class="memdesc:af73f313035fea6e949e6007a44a80546"><td class="mdescLeft">&#160;</td><td class="mdescRight">Extract the XMSS parameter set for which an exported public key was generated.  <a href="signing_8h.html#af73f313035fea6e949e6007a44a80546">More...</a><br /></td></tr>
+<tr class="separator:af73f313035fea6e949e6007a44a80546"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Public API for the XMSS signing library. </p>
+<p>Despite many functions in this library listing <a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8acc1d8bf6169dcf45863f0373c6e97a91" title="A fault was detected.">XMSS_ERR_FAULT_DETECTED</a> as a possible return value, the signing library is <em>not</em> fault-injection-tolerant. The return value can still occur, as <em>some</em> faults <em>may</em> be detected. The majority of these will be simple single-bit errors that would cause corruption if allowed to persist. </p>
 </div><h2 class="groupheader">Function Documentation</h2>
 <a id="a606eaa18a018d3be0379c0b5432b104e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a606eaa18a018d3be0379c0b5432b104e">&#9670;&nbsp;</a></span>xmss_calculate_public_key_part()</h2>
@@ -302,7 +313,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Initialize a new instantiation of the signature key and generation library. </p>
-<h1><a class="anchor" id="autotoc_md55"></a>
+<h1><a class="anchor" id="autotoc_md58"></a>
 Memory Management</h1>
 <p>The library needs to allocate and deallocate memory during several calls. The user of the library must provide a <a class="el" href="types_8h.html#af1a9e34490d717c8cc713157697d750c" title="A function to reallocate memory.">XmssReallocFunction</a> and <a class="el" href="types_8h.html#a50031a0fdc84760a9e99a09177b1cc3b" title="A function to deallocate memory.">XmssFreeFunction</a> implementation. This allows, for example, an implementation that does not use any dynamic memory allocations. If dynamic memory allocation is available on the target platform, then one can simply pass the standard C library implementations for <code>realloc()</code> and <code>free()</code>.</p>
 <p>Whenever a function in this library has a pointer-to-pointer-to-struct parameter, it will allocate memory for that structure using the provided pointer's initial value as input pointer to the user-provided <a class="el" href="types_8h.html#af1a9e34490d717c8cc713157697d750c" title="A function to reallocate memory.">XmssReallocFunction</a>. For every pointer-to-pointer-to-struct parameter a single call to the user-provided <a class="el" href="types_8h.html#af1a9e34490d717c8cc713157697d750c" title="A function to reallocate memory.">XmssReallocFunction</a> will be made.</p>
@@ -396,6 +407,61 @@ Memory Management</h1>
     <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a9f393664fc1db7721e05ffd65ad3dcb0" title="An unexpected NULL pointer was passed.">XMSS_ERR_NULL_POINTER</a></td><td>A NULL pointer was passed. </td></tr>
     <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8afc77b1116832b3aebf747a87fe50ddc7" title="The passed context is in an incorrect state.">XMSS_ERR_BAD_CONTEXT</a></td><td><code>key_context</code> is not a correctly initialized context. </td></tr>
     <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8aaa65985c41cd11598a8e97c472cc216c" title="The key context does not have a public key loaded.">XMSS_ERR_NO_PUBLIC_KEY</a></td><td><code>key_context</code> does not have a public key loaded. </td></tr>
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8acc1d8bf6169dcf45863f0373c6e97a91" title="A fault was detected.">XMSS_ERR_FAULT_DETECTED</a></td><td>A bit error was detected. (Note that bit errors can also cause different errors or segfaults.) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a863f25a1de0933d18e4b7a7788ffe5bd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a863f25a1de0933d18e4b7a7788ffe5bd">&#9670;&nbsp;</a></span>xmss_export_public_key_from_stored_keys()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a> xmss_export_public_key_from_stored_keys </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structXmssPublicKey.html">XmssPublicKey</a> *&#160;</td>
+          <td class="paramname"><em>exported_pub_key</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structXmssPrivateKeyStatelessBlob.html">XmssPrivateKeyStatelessBlob</a> *&#160;</td>
+          <td class="paramname"><em>private_key</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structXmssPublicKeyInternalBlob.html">XmssPublicKeyInternalBlob</a> *&#160;</td>
+          <td class="paramname"><em>pub_key</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Derive an exported public key from a stored private key and public key. </p>
+<p>This rewrites a stored private and public key to an exported public key without the need to initialize the library and load the keys.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[out]</td><td class="paramname">exported_pub_key</td><td>The exported public key to verify. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">private_key</td><td>The stateless private key part to export the SEED from . </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">pub_key</td><td>The public key blob to export the ROOT from. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Return values</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969" title="Success.">XMSS_OKAY</a></td><td>Success. </td></tr>
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a9f393664fc1db7721e05ffd65ad3dcb0" title="An unexpected NULL pointer was passed.">XMSS_ERR_NULL_POINTER</a></td><td>A NULL pointer was passed. </td></tr>
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a02fdc62d57568f7f140285493af08284" title="A blob structure was found to be invalid.">XMSS_ERR_INVALID_BLOB</a></td><td><code>private_key</code> or <code>pub_key</code> contains invalid data. </td></tr>
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a3c298a0dceb2f9fa75f4b9ec71061679" title="A mismatch was detected between arguments.">XMSS_ERR_ARGUMENT_MISMATCH</a></td><td><code>private_key</code> and <code>pub_key</code> were not generated for the same parameter set. </td></tr>
     <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8acc1d8bf6169dcf45863f0373c6e97a91" title="A fault was detected.">XMSS_ERR_FAULT_DETECTED</a></td><td>A bit error was detected. (Note that bit errors can also cause different errors or segfaults.) </td></tr>
   </table>
   </dd>
@@ -521,7 +587,7 @@ Memory Management</h1>
 <p>After the private key has been generated the returned blobs should immediately be stored in a secure location and (securely) wiped from memory.</p>
 <p>A newly generated private key is a single partition that covers the entire key's signature space.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="signing_8h.html#aa3fa12b5f0aa765849552dcba6158781" title="Partition a private key into two private keys.">xmss_partition_signature_space()</a> for more information on private key partitions.</dd></dl>
-<h1><a class="anchor" id="autotoc_md56"></a>
+<h1><a class="anchor" id="autotoc_md59"></a>
 Index Obfuscation</h1>
 <p>Index obfuscation, if enabled, is part of the private key. A vital part of XMSS' security is preventing double use of the same key. This is normally done by keeping track of the last used index, but with index obfuscation this is less trivial. Making the obfuscation a part of the private key ensures that used index tracking remains secure.</p>
 <p>To initialize the index obfuscation random data is required. It is not a problem if not enough random data of the highest quality is available: index obfuscation is not a security feature but mere obfuscation. If only lower quality random is available, that is fine. Whatever random is used, it MUST be completely separate from the secure random that is used to generate the private key itself.</p>
@@ -609,12 +675,12 @@ Index Obfuscation</h1>
 
 <p>Set up the process of generating the public key. </p>
 <p>During the calculation of the public key a cache is immediately created, as well.</p>
-<h1><a class="anchor" id="autotoc_md57"></a>
+<h1><a class="anchor" id="autotoc_md60"></a>
 Public Key Generation in Multiple Parts</h1>
 <p>Generating the public key is split into three parts to allow tracking progress and utilizing multiple cores. The first part is the setup, using <a class="el" href="signing_8h.html#a9f3e2e4231b275cd48102fbdeb4197fb" title="Set up the process of generating the public key.">xmss_generate_public_key()</a>. During setup a division of the work is chosen, the number of partitions that need to be generated. Then during the second step each of those partitions is executed separately, via calls to <a class="el" href="signing_8h.html#a606eaa18a018d3be0379c0b5432b104e" title="Perform work on an ongoing public key calculation.">xmss_calculate_public_key_part()</a>. This is where the majority of all calculations is done. Finally, after all partitions' work has been finished, the final result can be calculated by calling <a class="el" href="signing_8h.html#aca0507dfa8d9b4a875ae982f7f53c283" title="Finalize calculation on a public key.">xmss_finish_calculate_public_key()</a>.</p>
 <p>The division into multiple partitions allows tracking progress by tracking how many partitions have finished. With 1024 partitions, each partition is just under 0.1% of the work, which is excellent for something like a progress bar. Dividing the work into multiple partitions also allows using multiple cores for the calculations: each partition's calculations are entirely independent from the others, so it is inherently safe to run the calculations for several partitions in parallel.</p>
 <p>When no calculations are being processed, for example when some of the <a class="el" href="signing_8h.html#a606eaa18a018d3be0379c0b5432b104e" title="Perform work on an ongoing public key calculation.">xmss_calculate_public_key_part()</a> calls have finished and all the others have not yet been started, the process of calculating the public key can be aborted by simply deallocating the key generation context.</p>
-<h1><a class="anchor" id="autotoc_md58"></a>
+<h1><a class="anchor" id="autotoc_md61"></a>
 Caching types</h1>
 <p>Two different types of caching can be employed. The type to use is passed in the <code>cache_type</code> parameter. The effects of the cache depends on the cache level. Single level caching will cache the nodes at only that level, whereas top caching will also cache the nodes between that level and the root. Top caching can be considered the cumulative version of single level caching, adding one more level of cache as the level decreases whereas single level caching simply caches the next level.</p>
 <p>To compare the two, the table below summarizes which levels' nodes are cached for a given cache level. Note that $h$ is the height of the tree.</p>
@@ -706,6 +772,146 @@ Caching types</h1>
     <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969" title="Success.">XMSS_OKAY</a></td><td>Success. </td></tr>
     <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a9f393664fc1db7721e05ffd65ad3dcb0" title="An unexpected NULL pointer was passed.">XMSS_ERR_NULL_POINTER</a></td><td>A NULL pointer was passed. </td></tr>
     <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a02fdc62d57568f7f140285493af08284" title="A blob structure was found to be invalid.">XMSS_ERR_INVALID_BLOB</a></td><td>The data in <code>pub_key</code> is not valid. </td></tr>
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8acc1d8bf6169dcf45863f0373c6e97a91" title="A fault was detected.">XMSS_ERR_FAULT_DETECTED</a></td><td>A bit error was detected. (Note that bit errors can also cause different errors or segfaults.) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="af73f313035fea6e949e6007a44a80546"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af73f313035fea6e949e6007a44a80546">&#9670;&nbsp;</a></span>xmss_get_parameter_set_in_exported_public_key()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a> xmss_get_parameter_set_in_exported_public_key </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#ae28a452b1a628877fd2fa9eb9502af68">XmssParameterSetOID</a> *&#160;</td>
+          <td class="paramname"><em>parameter_set</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structXmssPublicKey.html">XmssPublicKey</a> *&#160;</td>
+          <td class="paramname"><em>exported_pub_key</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Extract the XMSS parameter set for which an exported public key was generated. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[out]</td><td class="paramname">parameter_set</td><td>The parameter set for which the public key was generated. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">exported_pub_key</td><td>The exported public key to extract the parameter set from. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Return values</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969" title="Success.">XMSS_OKAY</a></td><td>Success. </td></tr>
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a9f393664fc1db7721e05ffd65ad3dcb0" title="An unexpected NULL pointer was passed.">XMSS_ERR_NULL_POINTER</a></td><td>A NULL pointer was passed. </td></tr>
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a02fdc62d57568f7f140285493af08284" title="A blob structure was found to be invalid.">XMSS_ERR_INVALID_BLOB</a></td><td><code>public_key</code> contains invalid data. </td></tr>
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8acc1d8bf6169dcf45863f0373c6e97a91" title="A fault was detected.">XMSS_ERR_FAULT_DETECTED</a></td><td>A bit error was detected. (Note that bit errors can also cause different errors or segfaults.) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a7705650aa6277d983e62835fd2e89ea5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7705650aa6277d983e62835fd2e89ea5">&#9670;&nbsp;</a></span>xmss_get_parameter_set_in_private_key_stateless()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a> xmss_get_parameter_set_in_private_key_stateless </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#ae28a452b1a628877fd2fa9eb9502af68">XmssParameterSetOID</a> *&#160;</td>
+          <td class="paramname"><em>parameter_set</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structXmssPrivateKeyStatelessBlob.html">XmssPrivateKeyStatelessBlob</a> *&#160;</td>
+          <td class="paramname"><em>private_key</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Extract the XMSS parameter set for which a private key was generated. </p>
+<p>This function can be used to bootstrap library initialization when using a previously stored private key.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[out]</td><td class="paramname">parameter_set</td><td>The parameter set for which the private key was generated. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">private_key</td><td>The private key part to extract the parameter set from. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Return values</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969" title="Success.">XMSS_OKAY</a></td><td>Success. </td></tr>
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a9f393664fc1db7721e05ffd65ad3dcb0" title="An unexpected NULL pointer was passed.">XMSS_ERR_NULL_POINTER</a></td><td>A NULL pointer was passed. </td></tr>
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a02fdc62d57568f7f140285493af08284" title="A blob structure was found to be invalid.">XMSS_ERR_INVALID_BLOB</a></td><td><code>private_key</code> contains invalid data. </td></tr>
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8acc1d8bf6169dcf45863f0373c6e97a91" title="A fault was detected.">XMSS_ERR_FAULT_DETECTED</a></td><td>A bit error was detected. (Note that bit errors can also cause different errors or segfaults.) </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="afb15f0d7e3b8afc0734e58b7f11f0b68"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb15f0d7e3b8afc0734e58b7f11f0b68">&#9670;&nbsp;</a></span>xmss_get_parameter_set_in_public_key()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8">XmssError</a> xmss_get_parameter_set_in_public_key </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="types_8h.html#ae28a452b1a628877fd2fa9eb9502af68">XmssParameterSetOID</a> *&#160;</td>
+          <td class="paramname"><em>parameter_set</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structXmssPublicKeyInternalBlob.html">XmssPublicKeyInternalBlob</a> *&#160;</td>
+          <td class="paramname"><em>pub_key</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Extract the XMSS parameter set for which a public key was generated. </p>
+<p>This function can be used to bootstrap library initialization when using a previously stored public key.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[out]</td><td class="paramname">parameter_set</td><td>The parameter set for which the public key was generated. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">pub_key</td><td>The public key to extract the parameter set from. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="retval"><dt>Return values</dt><dd>
+  <table class="retval">
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a882a80a9d4c9a955df2fb9504e9ff969" title="Success.">XMSS_OKAY</a></td><td>Success. </td></tr>
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a9f393664fc1db7721e05ffd65ad3dcb0" title="An unexpected NULL pointer was passed.">XMSS_ERR_NULL_POINTER</a></td><td>A NULL pointer was passed. </td></tr>
+    <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8a02fdc62d57568f7f140285493af08284" title="A blob structure was found to be invalid.">XMSS_ERR_INVALID_BLOB</a></td><td><code>pub_key</code> contains invalid data. </td></tr>
     <tr><td class="paramname"><a class="el" href="types_8h.html#a5c29fa42780309b65c50759b4c7b65f8acc1d8bf6169dcf45863f0373c6e97a91" title="A fault was detected.">XMSS_ERR_FAULT_DETECTED</a></td><td>A bit error was detected. (Note that bit errors can also cause different errors or segfaults.) </td></tr>
   </table>
   </dd>
